@@ -1,0 +1,3 @@
+nom_scenario,cycle,string(current_date),v_voiture,v_velo,v_bus,nb_routes_congestionnees,moy_trajet'voiture',moy_trajet'vélo',moy_trajet'piéton',moy_trajet'piéton+bus',nb_detours,pollution_totale
+mobilite_1_reference,0,2025-03-10 07:30:00,0.0,0.0,0.0,0,0.0,0.0,0.0,0.0,0,0.0
+mobilite_1_reference,150,2025-03-10 07:35:00,122.66720872163282,10.677831364508945,240.66939118728428,1,0.18076702305712564,0.34761904761904766,1.7333333333333332,0.0,0,15.405181122533003
