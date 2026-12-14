@@ -6,7 +6,9 @@
 *   Les pompiers partent de la caserne, vont sur l'accident, emmènent la victime à l'hôpital puis
 *   rentrent à la caserne. Véhicule vide = rouge, véhicule avec un patient = bleu.
 *
-*   Agents : route, intersection, feu, batiment, hopital, caserne, accident, voiture, vehicule_secours.
+*   Un hélicoptère du SAMU, basé à l'hôpital principal, vole en ligne droite vers les accidents
+*   éloignés ou vitaux.
+*   Agents : route, intersection, feu, batiment, hopital, caserne, accident, voiture, vehicule_secours, helicoptere.
 *   Interactions locales :
 *     - chaque route calcule sa vitesse à partir des véhicules qui roulent dessus ;
 *     - les feux tricolores (réels, issus d'OSM) arrêtent les voitures ; les secours passent au rouge en ralentissant ;
@@ -76,6 +78,14 @@ global {
 	int nb_chantiers <- 2;
 	float rayon_chantier <- 100.0;        // m
 	bool sauver_csv <- true;
+	int lits_par_hopital <- 6;            // lits d'urgence par hôpital
+	float duree_sejour_min <- 60.0;       // min : un patient occupe son lit pendant ce temps
+	float occupation_initiale <- 0.6;     // part des lits déjà occupés au début
+	int nb_helicos <- 1;                  // hélicoptères du SAMU (basés à l'hôpital principal)
+	float vitesse_helico_kmh <- 200.0;    // km/h, en ligne droite (ignore routes et bouchons)
+	float seuil_helico <- 800.0;          // m : accident à plus de cette distance de tout hôpital -> hélico
+	float part_vitale <- 0.1;             // part d'urgences vitales confiées à l'hélico
+	float duree_sur_place_helico <- 3.0 #mn;
 
 	// =====================================================================
 	// 4. RÉSEAU, AGENTS PARTICULIERS ET INDICATEURS
@@ -98,6 +108,7 @@ global {
 	list<float> acc_heures <- [];
 	list<point> acc_lieux <- [];
 	list<string> acc_types <- [];
+	list<bool> acc_vital <- [];           // urgence vitale (hélicoptère)
 	int prochain_accident <- 0;
 
 	vehicule_secours vehicule_suivi;
@@ -113,6 +124,11 @@ global {
 	int nb_gene_mamie <- 0;
 	int nb_routes_osm_travaux <- 0;
 	int nb_routes_interdites <- 0;
+	hopital hopital_principal;            // hélistation
+	list<float> arrivee_helico <- [];
+	list<float> total_helico <- [];
+	int nb_missions_helico <- 0;
+	int nb_redirections <- 0;             // patients emmenés ailleurs car l'hôpital le plus proche est plein
 
 	// =====================================================================
 	// 5. INITIALISATION
@@ -256,6 +272,7 @@ global {
 			add t to: acc_heures;
 			add one_of(intersection).location to: acc_lieux;
 			add (flip(part_accidents_pompiers) ? "pompiers" : "SAMU") to: acc_types;
+			add flip(part_vitale) to: acc_vital;
 		}
 
 		// --- 5.6 Scénarios qui modifient la voirie
@@ -344,6 +361,19 @@ global {
 		}
 		write "Voitures : " + nb_voitures + " | ambulances : " + (vehicule_secours count (each.service = "SAMU"))
 			+ " | pompiers : " + nb_pompiers;
+		// lits des hôpitaux (tirés APRÈS les accidents : les accidents restent identiques)
+		ask hopital {
+			lits <- lits_par_hopital;
+			loop times: int(lits * occupation_initiale) { add rnd(0.0, duree_sejour_min * 60.0) to: sorties; }
+			complet <- length(sorties) >= lits;
+		}
+		// hélicoptère(s) du SAMU : hélistation sur l'hôpital le plus central
+		hopital_principal <- hopital closest_to world.location;
+		create helicoptere number: nb_helicos {
+			base <- hopital_principal.location;
+			location <- base;
+		}
+		write "Hélicoptères : " + nb_helicos + " à " + hopital_principal.nom;
 		point_suivi <- world.location;
 	}
 
@@ -367,6 +397,11 @@ global {
 		string s <- acc_types[prochain_accident];
 		if (s = "pompiers" and nb_pompiers = 0) { s <- "SAMU"; }
 		if (s = "SAMU" and (vehicule_secours count (each.service = "SAMU")) = 0) { s <- "pompiers"; }
+		// accident loin de tout hôpital ou urgence vitale : on envoie l'hélicoptère
+		if (nb_helicos > 0) {
+			float d_hop <- min(hopital collect (each.location distance_to n.location));
+			if (acc_vital[prochain_accident] or d_hop > seuil_helico) { s <- "helico"; }
+		}
 		create accident {
 			location <- n.location;
 			service_demande <- s;
@@ -388,11 +423,11 @@ global {
 	}
 
 	action enregistrer_arrivee (string s, float d) {
-		if (s = "SAMU") { add d to: arrivee_samu; } else { add d to: arrivee_pompiers; }
+		if (s = "SAMU") { add d to: arrivee_samu; } else if (s = "helico") { add d to: arrivee_helico; } else { add d to: arrivee_pompiers; }
 	}
 
 	action enregistrer_patient (string s, string hop, float arrivee, float total) {
-		if (s = "SAMU") { add total to: total_samu; } else { add total to: total_pompiers; }
+		if (s = "SAMU") { add total to: total_samu; } else if (s = "helico") { add total to: total_helico; } else { add total to: total_pompiers; }
 		nb_patients_hopital <- nb_patients_hopital + 1;
 		write "[" + string(current_date) + "] " + s + " -> " + hop + " : sur place en " + (arrivee with_precision 1)
 			+ " min, à l'hôpital en " + (total with_precision 1) + " min";
@@ -403,6 +438,7 @@ global {
 	}
 }
 
+// =========================================================================
 // AGENTS FIXES
 // =========================================================================
 
@@ -493,12 +529,28 @@ species hopital {
 	string nom;
 	point acces;
 	int nb_patients <- 0;
+	int lits <- 6;
+	list<float> sorties <- [];   // heure de sortie de chaque patient hospitalisé (1 par lit occupé)
+	bool complet <- false;
+
+	// les patients guéris libèrent leur lit
+	reflex liberer_lits {
+		sorties <- sorties where (each > time);
+		complet <- length(sorties) >= lits;
+	}
+
+	action admettre {
+		add time + duree_sejour_min * 60.0 to: sorties;
+		nb_patients <- nb_patients + 1;
+		complet <- length(sorties) >= lits;
+	}
 
 	aspect defaut {
-		draw circle(35.0) at: location color: #white border: #red;
-		draw rectangle(42.0, 12.0) at: location color: #red;
-		draw rectangle(12.0, 42.0) at: location color: #red;
-		draw nom + " (" + nb_patients + " patients)" at: location + {40.0, -20.0} color: #white;
+		draw circle(35.0) at: location color: complet ? #red : #white border: #red;
+		draw rectangle(42.0, 12.0) at: location color: complet ? #white : #red;
+		draw rectangle(12.0, 42.0) at: location color: complet ? #white : #red;
+		draw nom + " : " + length(sorties) + "/" + lits + " lits" + (complet ? " (PLEIN)" : "")
+			at: location + {40.0, -20.0} color: complet ? #red : #white;
 	}
 }
 
@@ -508,19 +560,19 @@ species caserne {
 
 	aspect defaut {
 		draw square(50.0) at: location color: #red border: #yellow;
-		draw "🚒" at: location + {-12.0, 10.0} color: #white font: font("SansSerif", 22, #plain);
+		draw "18" at: location + {-10.0, 8.0} color: #white font: font("SansSerif", 20, #bold);
 		draw nom at: location + {35.0, -20.0} color: #orange;
 	}
 }
 
 species accident {
-	string service_demande;   // "SAMU" ou "pompiers"
+	string service_demande;   // "SAMU", "pompiers" ou "helico"
 	float heure_appel;
-	vehicule_secours pris_par;
+	agent pris_par;           // véhicule de secours ou hélicoptère
 	bool secours_sur_place <- false;
 
 	aspect defaut {
-		rgb c <- (service_demande = "pompiers") ? #orange : #yellow;
+		rgb c <- (service_demande = "pompiers") ? #orange : ((service_demande = "helico") ? #cyan : #yellow);
 		draw triangle(34.0) color: c border: #red;
 		draw "!" at: location + {-3.0, 8.0} color: #red font: font("SansSerif", 18, #bold);
 		draw (secours_sur_place ? "prise en charge" : ((pris_par = nil) ? "en attente" : "secours en route"))
@@ -644,6 +696,7 @@ species vehicule_secours parent: vehicule {
 	point base;
 	accident mission;
 	hopital hopital_dest;
+	bool redirige <- false;          // vrai si l'hôpital le plus proche était plein
 	float heure_appel_mission <- 0.0;
 	float arrivee_mission <- 0.0;
 	float fin_sur_place <- 0.0;
@@ -674,6 +727,19 @@ species vehicule_secours parent: vehicule {
 	}
 
 	reflex rouler when: etat in ["vers_accident", "vers_hopital", "retour_base"] {
+		// l'hôpital visé est devenu plein pendant le trajet : on part vers le suivant
+		if (etat = "vers_hopital" and hopital_dest != nil and hopital_dest.complet) {
+			hopital ancien <- hopital_dest;
+			do choisir_hopital;
+			if (hopital_dest != nil and hopital_dest != ancien) {
+				nb_redirections <- nb_redirections + 1;
+				write service + " : " + ancien.nom + " est plein pendant le trajet, direction " + hopital_dest.nom;
+				cible <- hopital_dest.acces;
+				recalcul <- true;
+			} else {
+				hopital_dest <- ancien;   // tous les hôpitaux sont pleins : on garde la destination
+			}
+		}
 		if (cycle mod 30 = 0) { recalcul <- true; }   // GPS : itinéraire recalculé avec le trafic
 		do calculer_vitesse;
 		// interaction locale : voitures juste devant sur la même route
@@ -705,6 +771,10 @@ species vehicule_secours parent: vehicule {
 		mission <- nil;
 		patient_a_bord <- true;
 		do choisir_hopital;
+		if (redirige) {
+			nb_redirections <- nb_redirections + 1;
+			write service + " : l'hôpital le plus proche est plein, direction " + hopital_dest.nom;
+		}
 		if (hopital_dest = nil) {
 			do abandon;
 		} else {
@@ -715,17 +785,22 @@ species vehicule_secours parent: vehicule {
 		}
 	}
 
-	// l'hôpital le plus rapide à rejoindre avec le trafic actuel
+	// l'hôpital le plus rapide à rejoindre avec le trafic actuel ET qui a un lit libre
 	action choisir_hopital {
 		hopital_dest <- nil;
+		hopital plus_rapide <- nil;
 		float meilleur <- -1.0;
+		float meilleur_tous <- -1.0;
 		loop h over: hopital {
 			path p <- path_between(g_secours, location, h.acces);
 			if (p != nil and not empty(p.edges)) {
 				float tps <- sum(list<route>(p.edges) collect each.temps_trafic);
-				if (meilleur < 0 or tps < meilleur) { meilleur <- tps; hopital_dest <- h; }
+				if (meilleur_tous < 0 or tps < meilleur_tous) { meilleur_tous <- tps; plus_rapide <- h; }
+				if (not h.complet and (meilleur < 0 or tps < meilleur)) { meilleur <- tps; hopital_dest <- h; }
 			}
 		}
+		if (hopital_dest = nil) { hopital_dest <- plus_rapide; }   // tous pleins : on va quand même au plus rapide
+		redirige <- (hopital_dest != nil and plus_rapide != nil and hopital_dest != plus_rapide);
 	}
 
 	action arrivee {
@@ -737,7 +812,7 @@ species vehicule_secours parent: vehicule {
 			fin_sur_place <- time + duree_sur_place;
 			cible <- nil;
 		} else if (etat = "vers_hopital") {
-			hopital_dest.nb_patients <- hopital_dest.nb_patients + 1;
+			ask hopital_dest { do admettre; }
 			ask world {
 				do enregistrer_patient(s: myself.service, hop: myself.hopital_dest.nom,
 					arrivee: myself.arrivee_mission, total: (time - myself.heure_appel_mission) / 60.0);
@@ -782,13 +857,111 @@ species vehicule_secours parent: vehicule {
 		if (en_mission) {
 			draw circle(28.0) color: rgb(255, 255, 255, 40) border: (cycle mod 2 = 0) ? #blue : #red;   // gyrophare
 		}
-		if (service = "SAMU") {
-			draw circle(26.0) color: patient_a_bord ? rgb(0, 80, 255, 120) : rgb(255, 0, 0, 120);
-			draw icone_amb_vide size: {50.0, 50.0};
-		} else {
-			draw circle(26.0) color: patient_a_bord ? rgb(0, 80, 255, 120) : rgb(255, 0, 0, 120);
-			draw icone_pomp_vide size: {50.0, 50.0};
+		// icônes PNG (dossier includes) : vide = rouge, patient à bord = bleu
+		draw circle(26.0) color: patient_a_bord ? rgb(0, 80, 255, 120) : rgb(255, 0, 0, 120);
+		draw ((service = "SAMU") ? icone_amb_vide : icone_pomp_vide) size: {50.0, 50.0};
+	}
+}
+
+species helicoptere skills: [moving] {
+	string etat <- "disponible";     // disponible, vers_accident, sur_place, vers_hopital, retour_base
+	bool en_mission <- false update: etat in ["vers_accident", "vers_hopital"];
+	bool patient_a_bord <- false;
+	point base;                      // hélistation
+	point cible;
+	accident mission;
+	hopital hopital_dest;
+	float heure_appel_mission <- 0.0;
+	float arrivee_mission <- 0.0;
+	float fin_sur_place <- 0.0;
+	image_file icone_helico <- image_file("../includes/helicoptere.png");
+
+	// prend l'urgence "hélico" en attente la plus proche (aussi en rentrant à la base)
+	reflex choisir_mission when: etat in ["disponible", "retour_base"] {
+		list<accident> libres <- accident where (each.pris_par = nil and each.service_demande = "helico");
+		if (not empty(libres)) {
+			mission <- libres closest_to self;
+			mission.pris_par <- self;
+			heure_appel_mission <- mission.heure_appel;
+			etat <- "vers_accident";
+			cible <- mission.location;
 		}
+	}
+
+	// vol en ligne droite : pas de graphe, pas de bouchons, pas de feux
+	reflex voler when: etat in ["vers_accident", "vers_hopital", "retour_base"] {
+		// l'hôpital visé est devenu plein pendant le vol : on va au suivant
+		if (etat = "vers_hopital" and hopital_dest.complet) {
+			hopital ancien <- hopital_dest;
+			do choisir_hopital;
+			if (hopital_dest != ancien) {
+				nb_redirections <- nb_redirections + 1;
+				write "Hélico : " + ancien.nom + " est plein pendant le vol, direction " + hopital_dest.nom;
+				cible <- hopital_dest.location;
+			}
+		}
+		float v <- vitesse_helico_kmh / 3.6;
+		if ((location distance_to cible) <= v * step) {
+			location <- cible;
+			do arrivee;
+		} else {
+			do goto target: cible speed: v;
+		}
+	}
+
+	reflex prise_en_charge when: etat = "sur_place" and time >= fin_sur_place {
+		ask mission { do die; }
+		mission <- nil;
+		patient_a_bord <- true;
+		hopital plus_proche <- hopital closest_to self;
+		do choisir_hopital;
+		if (hopital_dest != plus_proche) {
+			nb_redirections <- nb_redirections + 1;
+			write "Hélico : " + plus_proche.nom + " est plein, direction " + hopital_dest.nom;
+		}
+		etat <- "vers_hopital";
+		cible <- hopital_dest.location;
+	}
+
+	// en vol, l'hôpital le plus rapide est le plus proche : on prend le plus proche qui a un lit libre
+	action choisir_hopital {
+		list<hopital> libres <- hopital where (not each.complet);
+		hopital_dest <- empty(libres) ? (hopital closest_to self) : (libres closest_to self);
+	}
+
+	action arrivee {
+		if (etat = "vers_accident") {
+			arrivee_mission <- (time - heure_appel_mission) / 60.0;
+			ask world { do enregistrer_arrivee(s: "helico", d: myself.arrivee_mission); }
+			mission.secours_sur_place <- true;
+			etat <- "sur_place";
+			fin_sur_place <- time + duree_sur_place_helico;
+		} else if (etat = "vers_hopital") {
+			ask hopital_dest { do admettre; }
+			ask world {
+				do enregistrer_patient(s: "helico", hop: myself.hopital_dest.nom,
+					arrivee: myself.arrivee_mission, total: (time - myself.heure_appel_mission) / 60.0);
+			}
+			nb_missions_helico <- nb_missions_helico + 1;
+			patient_a_bord <- false;
+			etat <- "retour_base";
+			cible <- base;
+		} else {
+			etat <- "disponible";
+		}
+	}
+
+	aspect defaut {
+		// hélistation
+		draw circle(22.0) at: base color: rgb(40, 40, 40) border: #white;
+		draw "H" at: base + {-6.0, 8.0} color: #white font: font("SansSerif", 20, #bold);
+		// trajectoire prévue (ligne droite)
+		if (cible != nil and etat in ["vers_accident", "vers_hopital", "retour_base"]) {
+			draw line([location, cible]) color: patient_a_bord ? #deepskyblue : #tomato width: 2.0;
+		}
+		// rouge = vide, bleu = patient à bord
+		draw circle(30.0) color: patient_a_bord ? rgb(0, 80, 255, 120) : rgb(255, 0, 0, 120);
+		draw icone_helico size: {60.0, 60.0};
 	}
 }
 
@@ -810,6 +983,13 @@ experiment Base virtual: true type: gui {
 	parameter "Part d'accidents graves (pompiers)" var: part_accidents_pompiers init: 0.4 min: 0.0 max: 1.0 category: "Secours";
 	parameter "Sensibilité des secours aux bouchons" var: sensibilite_secours init: 0.5 min: 0.0 max: 1.0 category: "Secours";
 	parameter "Enregistrer les missions (CSV)" var: sauver_csv init: true category: "Secours";
+	parameter "Lits par hôpital" var: lits_par_hopital init: 6 min: 1 max: 100 category: "Hôpitaux";
+	parameter "Durée d'hospitalisation (min)" var: duree_sejour_min init: 60.0 min: 5.0 max: 600.0 category: "Hôpitaux";
+	parameter "Lits déjà occupés au départ (part)" var: occupation_initiale init: 0.6 min: 0.0 max: 1.0 category: "Hôpitaux";
+	parameter "Hélicoptères du SAMU" var: nb_helicos init: 1 min: 0 max: 5 category: "Hélicoptère";
+	parameter "Vitesse de l'hélicoptère (km/h)" var: vitesse_helico_kmh init: 200.0 min: 80.0 max: 300.0 category: "Hélicoptère";
+	parameter "Distance à un hôpital pour envoyer l'hélico (m)" var: seuil_helico init: 800.0 min: 100.0 max: 10000.0 category: "Hélicoptère";
+	parameter "Part d'urgences vitales (hélico)" var: part_vitale init: 0.1 min: 0.0 max: 1.0 category: "Hélicoptère";
 
 	output {
 		display "Ville" type: opengl background: rgb(20, 20, 30) {
@@ -831,13 +1011,14 @@ experiment Base virtual: true type: gui {
 			species accident aspect: defaut;
 			species voiture aspect: defaut;
 			species vehicule_secours aspect: defaut;
+			species helicoptere aspect: defaut;
 			graphics "legende" {
 				float x <- world.shape.width * 0.02;
 				float y <- world.shape.height * 0.04;
 				float h <- world.shape.height * 0.03;
 				draw scenario + "  |  " + current_date.hour + "h" + ((current_date.minute < 10) ? "0" : "") + current_date.minute
 					+ ((current_date.second < 10) ? ":0" : ":") + current_date.second at: {x, y} color: #white;
-				draw "Secours : rouge = vide, bleu = patient à bord. Voitures roses = « mamies »." at: {x, y + h} color: #white;
+				draw "Secours : rouge = vide, bleu = patient à bord. Hélico : accidents cyan. Voitures roses = « mamies »." at: {x, y + h} color: #white;
 				draw "Routes : magenta = fermée (travaux), bleu foncé = interdite aux voitures (OSM)." at: {x, y + 2 * h} color: #lightgray;
 			}
 		}
@@ -854,6 +1035,7 @@ experiment Base virtual: true type: gui {
 			species accident aspect: defaut;
 			species voiture aspect: defaut;
 			species vehicule_secours aspect: defaut;
+			species helicoptere aspect: defaut;
 		}
 
 		display "Temps d'intervention" refresh: every(10 #cycles) {
@@ -862,10 +1044,13 @@ experiment Base virtual: true type: gui {
 				data "SAMU : patient à l'hôpital" value: empty(total_samu) ? 0.0 : mean(total_samu) color: #blue;
 				data "Pompiers : arrivée sur place" value: empty(arrivee_pompiers) ? 0.0 : mean(arrivee_pompiers) color: #orange;
 				data "Pompiers : patient à l'hôpital" value: empty(total_pompiers) ? 0.0 : mean(total_pompiers) color: #darkblue;
+				data "Hélico : arrivée sur place" value: empty(arrivee_helico) ? 0.0 : mean(arrivee_helico) color: #cyan;
+				data "Hélico : patient à l'hôpital" value: empty(total_helico) ? 0.0 : mean(total_helico) color: #teal;
 			}
 			chart "Évolution du temps moyen d'arrivée sur place (min)" type: series position: {0, 0.5} size: {1.0, 0.5} {
 				data "SAMU" value: empty(arrivee_samu) ? 0.0 : mean(arrivee_samu) color: #red;
 				data "Pompiers" value: empty(arrivee_pompiers) ? 0.0 : mean(arrivee_pompiers) color: #orange;
+				data "Hélico" value: empty(arrivee_helico) ? 0.0 : mean(arrivee_helico) color: #cyan;
 			}
 		}
 		monitor "Scénario" value: scenario;
@@ -874,9 +1059,14 @@ experiment Base virtual: true type: gui {
 		monitor "Patients arrivés à l'hôpital" value: nb_patients_hopital;
 		monitor "SAMU : arrivée moyenne (min)" value: (empty(arrivee_samu) ? 0.0 : mean(arrivee_samu)) with_precision 2;
 		monitor "Pompiers : arrivée moyenne (min)" value: (empty(arrivee_pompiers) ? 0.0 : mean(arrivee_pompiers)) with_precision 2;
-		monitor "Temps moyen jusqu'à l'hôpital (min)" value: (empty(total_samu + total_pompiers) ? 0.0 : mean(total_samu + total_pompiers)) with_precision 2;
+		monitor "Temps moyen jusqu'à l'hôpital (min)" value: (empty(total_samu + total_pompiers + total_helico) ? 0.0 : mean(total_samu + total_pompiers + total_helico)) with_precision 2;
 		monitor "Secondes perdues derrière une « mamie »" value: nb_gene_mamie;
 		monitor "Missions annulées" value: nb_echecs;
+		monitor "Patients redirigés (hôpital plein)" value: nb_redirections;
+		monitor "Missions hélicoptère terminées" value: nb_missions_helico;
+		monitor "Hélico : arrivée moyenne (min)" value: (empty(arrivee_helico) ? 0.0 : mean(arrivee_helico)) with_precision 2;
+		monitor "Hélico : patient à l'hôpital (min)" value: (empty(total_helico) ? 0.0 : mean(total_helico)) with_precision 2;
+		monitor "Lits occupés / total" value: string(sum(hopital collect length(each.sorties))) + " / " + string(sum(hopital collect each.lits));
 		monitor "Routes en travaux dans OSM" value: nb_routes_osm_travaux;
 		monitor "Routes interdites aux voitures (OSM)" value: nb_routes_interdites;
 	}
