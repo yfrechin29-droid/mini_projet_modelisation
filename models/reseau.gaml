@@ -1,23 +1,26 @@
 /**
-* Name: SecoursHopitauxOSM
-* Description: Accès à l'hôpital en ville, sur un réseau routier OpenStreetMap.
-*   L'ambulance part TOUJOURS du même endroit (le point du réseau le plus éloigné de l'hôpital)
-*   et suit TOUJOURS le même itinéraire (le plus rapide sans circulation). Seule la circulation
-*   change d'un scénario à l'autre, ce qui permet de comparer les temps d'intervention :
-*   sans circulation, circulation normale.
+* Name: reseau
+* Description: Secours en ville sur un réseau routier OpenStreetMap.
+*   Des accidents apparaissent au hasard. Une ambulance (SAMU) part d'un hôpital, va sur le lieu
+*   de l'accident, prend le patient en charge et l'emmène à l'hôpital le plus rapide à rejoindre.
+*   Les pompiers partent de la caserne, vont sur l'accident, emmènent la victime à l'hôpital puis
+*   rentrent à la caserne. Véhicule vide = rouge, véhicule avec un patient = bleu.
 *
-*   Agents : route, intersection, batiment, hopital, voiture, ambulance.
+*   Agents : route, intersection, feu, batiment, hopital, caserne, accident, voiture, vehicule_secours.
 *   Interactions locales :
 *     - chaque route calcule sa vitesse à partir des véhicules qui roulent dessus ;
-*     - chaque véhicule règle sa vitesse sur la route où il se trouve ;
-*     - les voitures proches d'une ambulance ralentissent et se rangent.
-*   Stratégies individuelles :
-*     - ambulance : "itinéraire fixe" (toujours le même) ou "GPS adaptatif" (recalcule avec le trafic) ;
-*     - voitures : "habitude" (chemin le plus court à vide) ou "GPS" (chemin avec le trafic).
-* Tags: osm, gis, traffic, emergency, hospital
+*     - les feux tricolores (réels, issus d'OSM) arrêtent les voitures ; les secours passent au rouge en ralentissant ;
+*     - une voiture qui entend une sirène à moins de 40 m se range sur le côté,
+*       sauf quelques conducteurs distraits ("mamies") qui ralentissent le véhicule de secours ;
+*     - les secours recalculent leur itinéraire avec le trafic toutes les 30 s (contournent bouchons et travaux).
+*   Données OSM utilisées : highway (type de route), maxspeed, lanes, oneway, junction,
+*     highway=construction (routes en travaux, fermées), access / motor_vehicle = no ou private
+*     (interdites aux voitures, ouvertes aux secours), amenity=hospital, amenity=fire_station
+*     (ou building=fire_station) et highway=traffic_signals / crossing=traffic_signals (feux).
+* Tags: osm, gis, traffic, emergency, hospital, fire, traffic lights
 */
 
-model SecoursHopitauxOSM
+model reseau
 
 global {
 
@@ -29,11 +32,12 @@ global {
 	map filtrage <- map([
 		"highway"::["motorway", "motorway_link", "trunk", "trunk_link", "primary", "primary_link",
 		            "secondary", "secondary_link", "tertiary", "tertiary_link",
-		            "unclassified", "residential", "living_street"],
+		            "unclassified", "residential", "living_street", "construction", "traffic_signals"],
+		"crossing"::["traffic_signals"],
 		"building"::["yes", "house", "residential", "apartments", "detached", "semidetached_house", "terrace",
 		             "commercial", "retail", "office", "industrial", "warehouse", "school", "university",
-		             "college", "hospital", "public", "civic", "church", "hotel", "garage"],
-		"amenity"::["hospital"]
+		             "college", "hospital", "public", "civic", "church", "hotel", "garage", "fire_station"],
+		"amenity"::["hospital", "fire_station"]
 	]);
 
 	file<geometry> osmfile <- file<geometry>(osm_file(fichier_osm, filtrage));
@@ -44,43 +48,71 @@ global {
 	list<string> grands_axes <- ["motorway", "trunk", "primary", "secondary", "tertiary"];
 
 	// =====================================================================
-	// 2. TEMPS ET HASARD (graine fixe : mêmes voitures à chaque lancement)
+	// 2. TEMPS ET HASARD
 	// =====================================================================
-	float seed <- 42.0;
-	float step <- 1.0 #s;
+	float seed <- 42.0;                  // graine fixe : mêmes accidents dans tous les scénarios
+	float step <- 1.0 #s;                // 1 cycle = 1 seconde
 	date starting_date <- date([2025, 3, 10, 8, 0, 0]);
 
 	// =====================================================================
 	// 3. PARAMÈTRES
 	// =====================================================================
 	string scenario <- "Circulation normale";
-	map<string, int> voitures_par_scenario <- ["Sans circulation"::0, "Circulation normale"::400];
-	float multiplicateur_trafic <- 1.0;    // adapte le nombre de voitures à la taille de la zone
-	float part_vers_itineraire <- 0.5;     // part des trajets de voitures qui croisent l'itinéraire
-	float part_gps <- 0.3;                 // part des conducteurs qui suivent un GPS
-	string strategie_ambulance <- "itinéraire fixe";   // "itinéraire fixe" ou "GPS adaptatif"
-	float sensibilite_ambulance <- 0.6;    // 0 = ignore les bouchons, 1 = les subit comme une voiture
-	float delai_entre_missions <- 60.0 #s;
+	map<string, int> voitures_par_scenario <- ["Sans circulation"::0, "Circulation normale"::400,
+		"Embouteillage"::1200, "Travaux"::500];
+	float multiplicateur_trafic <- 1.0;   // adapte le nombre de voitures à la taille de la zone
+	float part_gps <- 0.3;                // conducteurs qui évitent les bouchons
+	float part_mamies <- 0.1;             // conducteurs qui ne se rangent pas devant une sirène
+	int ambulances_par_hopital <- 1;
+	int nb_pompiers <- 2;
+	float accidents_par_heure <- 20.0;
+	float part_accidents_pompiers <- 0.4; // accidents graves : pompiers ; les autres : SAMU
+	float duree_sur_place <- 2.0 #mn;     // prise en charge du patient
+	float sensibilite_secours <- 0.5;     // 0 = ignore les bouchons, 1 = les subit comme une voiture
+	bool avec_feux <- true;
+	float duree_feu_vert <- 30.0 #s;
+	int nb_zones_bouchon <- 3;
+	float rayon_bouchon <- 120.0;         // m
+	int nb_chantiers <- 2;
+	float rayon_chantier <- 100.0;        // m
 	bool sauver_csv <- true;
 
 	// =====================================================================
-	// 4. RÉSEAU ET INDICATEURS
+	// 4. RÉSEAU, AGENTS PARTICULIERS ET INDICATEURS
 	// =====================================================================
-	graph g_complet;   // toutes les routes (sert à fixer le départ et l'itinéraire de référence)
-	graph g_libre;     // routes ouvertes, temps de parcours à vide
-	graph g_trafic;    // routes ouvertes, temps de parcours avec le trafic du moment
-	list<route> routes_ouvertes <- [];
+	graph g_complet;          // toutes les routes
+	graph g_voitures_libre;   // routes ouvertes aux voitures, temps à vide
+	graph g_voitures_trafic;  // routes ouvertes aux voitures, temps avec trafic
+	graph g_secours;          // routes ouvertes aux secours, temps avec trafic
+	list<route> routes_voitures <- [];
+	list<route> routes_secours <- [];
+	map<route, float> poids_longueur;   // longueur réelle : sert au DÉPLACEMENT (vitesse réaliste)
 
-	hopital hopital_cible;
-	point point_depart;
-	path itineraire_reference;     // itinéraire suivi (le même dans tous les scénarios)
-	list<point> points_itineraire <- [];
-	float temps_reference <- 0.0;  // min, itinéraire de référence sans aucune voiture
-	float longueur_itineraire <- 0.0;
+	caserne caserne_principale;
+	list<point> feux_osm <- [];          // feux tricolores réels (highway=traffic_signals)
+	float distance_max_feu <- 30.0;      // m : un feu OSM est rattaché au carrefour le plus proche
+	list<point> centres_bouchon <- [];
+	list<point> centres_chantier <- [];
 
-	list<float> temps_interventions <- [];   // minutes, du départ à l'arrivée à l'hôpital
-	float dernier_temps <- 0.0;
-	int nb_missions <- 0;
+	// accidents tirés à l'avance : identiques dans tous les scénarios
+	list<float> acc_heures <- [];
+	list<point> acc_lieux <- [];
+	list<string> acc_types <- [];
+	int prochain_accident <- 0;
+
+	vehicule_secours vehicule_suivi;
+	point point_suivi <- {0, 0};
+
+	list<float> arrivee_samu <- [];       // min, de l'appel à l'arrivée sur place
+	list<float> arrivee_pompiers <- [];
+	list<float> total_samu <- [];         // min, de l'appel à l'arrivée à l'hôpital
+	list<float> total_pompiers <- [];
+	int nb_accidents <- 0;
+	int nb_patients_hopital <- 0;
+	int nb_echecs <- 0;
+	int nb_gene_mamie <- 0;
+	int nb_routes_osm_travaux <- 0;
+	int nb_routes_interdites <- 0;
 
 	// =====================================================================
 	// 5. INITIALISATION
@@ -93,21 +125,35 @@ global {
 			string highway_str <- string(geom get ("highway"));
 			string building_str <- string(geom get ("building"));
 			string amenity_str <- string(geom get ("amenity"));
+			string crossing_str <- string(geom get ("crossing"));
 
+			// feux tricolores réels : points OSM highway=traffic_signals ou crossing=traffic_signals
+			if (length(geom.points) = 1 and (highway_str = "traffic_signals" or crossing_str = "traffic_signals")) {
+				add geom.location to: feux_osm;
+			}
 			if (amenity_str = "hospital") {
-				create hopital {
-					shape <- geom;
-					nom <- string(geom get ("name"));
-				}
+				create hopital { shape <- geom; nom <- string(geom get ("name")); }
+			} else if (amenity_str = "fire_station" or building_str = "fire_station") {
+				// caserne réelle : point, contour ou bâtiment marqué amenity=fire_station ou building=fire_station
+				create caserne { shape <- geom; nom <- string(geom get ("name")); }
 			}
 			if (building_str != nil and length(geom.points) > 2) {
 				create batiment { shape <- (geom.area > 0) ? geom : polygon(geom.points); }
 			} else if (highway_str != nil and length(geom.points) > 1) {
 				string ms <- string(geom get ("maxspeed"));
 				string ln <- string(geom get ("lanes"));
+				string acces_str <- string(geom get ("access"));
+				string motor_str <- string(geom get ("motor_vehicle"));
+				string constr <- string(geom get ("construction"));
 				create troncon_osm {
 					shape <- (geom.area > 0) ? polyline(geom.points) : geom;
-					categorie <- replace(highway_str, "_link", "");
+					en_travaux_osm <- (highway_str = "construction");
+					if (en_travaux_osm) {
+						categorie <- (constr != nil and (constr in vitesse_par_type.keys)) ? constr : "residential";
+					} else {
+						categorie <- replace(highway_str, "_link", "");
+					}
+					interdit_voitures <- (acces_str in ["no", "private"]) or (motor_str in ["no", "private"]);
 					sens <- string(geom get ("oneway"));
 					jonction <- string(geom get ("junction"));
 					float vd <- (categorie in vitesse_par_type.keys) ? vitesse_par_type[categorie] : 30.0;
@@ -116,7 +162,8 @@ global {
 				}
 			}
 		}
-		write "Tronçons OSM : " + length(troncon_osm) + ", bâtiments : " + length(batiment) + ", hôpitaux : " + length(hopital);
+		write "Tronçons OSM : " + length(troncon_osm) + ", bâtiments : " + length(batiment)
+			+ ", hôpitaux : " + length(hopital) + ", casernes : " + length(caserne) + ", feux OSM : " + length(feux_osm);
 
 		// --- 5.2 Réseau propre : découpage aux intersections, une route par sens de circulation
 		list<geometry> lignes <- clean_network(troncon_osm collect each.shape, 3.0, true, true);
@@ -132,6 +179,8 @@ global {
 				categorie <- origine.categorie;
 				vmax <- origine.vmax_kmh / 3.6;
 				voies <- origine.voies;
+				en_travaux_osm <- origine.en_travaux_osm;
+				interdit_voitures <- origine.interdit_voitures;
 				do initialiser;
 			}
 			if (not sens_unique) {
@@ -140,20 +189,27 @@ global {
 					categorie <- origine.categorie;
 					vmax <- origine.vmax_kmh / 3.6;
 					voies <- origine.voies;
+					en_travaux_osm <- origine.en_travaux_osm;
+					interdit_voitures <- origine.interdit_voitures;
 					do initialiser;
 				}
 			}
 		}
 		ask troncon_osm { do die; }
+		poids_longueur <- route as_map (each::each.longueur);
 		write "Routes : " + length(route);
 
-		// --- 5.3 Graphe complet et intersections
+		// --- 5.3 Graphe complet, intersections et routes qui arrivent à chaque intersection
 		g_complet <- directed(as_edge_graph(route)) with_weights (route as_map (each::each.temps_libre));
 		loop v over: g_complet.vertices {
 			create intersection { location <- point(v); }
 		}
+		ask route {
+			noeud_fin <- intersection closest_to point_fin;
+			ask noeud_fin { add myself to: entrantes; }
+		}
 
-		// --- 5.4 Hôpital cible : le plus proche du centre de la zone (fictif si aucun)
+		// --- 5.4 Hôpitaux et caserne (fictifs si absents de la zone)
 		if (empty(hopital)) {
 			write "ATTENTION : aucun hôpital dans la zone OSM, un hôpital fictif est placé au centre.";
 			create hopital {
@@ -161,74 +217,192 @@ global {
 				nom <- "Hôpital fictif";
 			}
 		}
+		// un même site peut être décrit par plusieurs objets OSM proches : on n'en garde qu'un
+		ask hopital {
+			if (not dead(self)) {
+				ask (hopital where (each != self and (each.location distance_to self.location) < 200.0)) { do die; }
+			}
+		}
 		ask hopital {
 			if (nom = nil or nom = "" or nom = "nil") { nom <- "Hôpital"; }
 			acces <- (intersection closest_to self).location;
 		}
-		hopital_cible <- hopital closest_to world.location;
-		write "Hôpital cible : " + hopital_cible.nom;
-
-		// --- 5.5 Point de départ FIXE : l'intersection la plus éloignée de l'hôpital
-		//         d'où l'on peut rejoindre l'hôpital (identique dans tous les scénarios)
-		list<intersection> candidats <- intersection sort_by (- (each distance_to hopital_cible.acces));
-		loop c over: candidats {
-			if (itineraire_reference = nil) {
-				path p <- path_between(g_complet, c.location, hopital_cible.acces);
-				if (p != nil and not empty(p.edges)) {
-					point_depart <- c.location;
-					itineraire_reference <- p;
-				}
+		// même chose pour les casernes (bâtiment + point "amenity" du même site)
+		ask caserne {
+			if (not dead(self)) {
+				ask (caserne where (each != self and (each.location distance_to self.location) < 200.0)) { do die; }
 			}
 		}
-		temps_reference <- sum(list<route>(itineraire_reference.edges) collect each.temps_libre) / 60.0;
-		longueur_itineraire <- sum(list<route>(itineraire_reference.edges) collect each.longueur);
-		write "Départ fixe à " + int(point_depart distance_to hopital_cible.acces) + " m à vol d'oiseau de l'hôpital ; itinéraire de "
-			+ int(longueur_itineraire) + " m, " + (temps_reference with_precision 1) + " min sans circulation";
+		if (empty(caserne)) {
+			write "ATTENTION : aucune caserne dans le fichier OSM (amenity=fire_station). Agrandissez la zone exportée "
+				+ "pour inclure la vraie caserne. En attendant, une caserne fictive est placée.";
+			create caserne {
+				point p <- {world.shape.width * 0.25, world.shape.height * 0.75};
+				shape <- circle(30.0) at_location ((intersection closest_to p).location);
+				nom <- "Caserne fictive";
+			}
+		}
+		ask caserne {
+			if (nom = nil or nom = "" or nom = "nil") { nom <- "Caserne"; }
+			acces <- (intersection closest_to self).location;
+		}
+		caserne_principale <- caserne closest_to world.location;
+		write "Hôpitaux : " + (hopital collect each.nom) + " | casernes : " + (caserne collect each.nom);
 
-		// --- 5.6 Graphes utilisés par les véhicules
-		routes_ouvertes <- list(route);
-		g_libre <- directed(as_edge_graph(routes_ouvertes)) with_weights (routes_ouvertes as_map (each::each.temps_libre));
-		g_trafic <- directed(as_edge_graph(routes_ouvertes)) with_weights (routes_ouvertes as_map (each::each.temps_trafic));
-		points_itineraire <- list<point>(itineraire_reference.vertices);
+		// --- 5.5 Accidents tirés à l'avance (avant tout autre tirage) : mêmes accidents partout
+		float t <- 60.0;
+		loop i from: 0 to: 199 {
+			t <- t + rnd(0.3, 1.7) * 3600.0 / max(0.1, accidents_par_heure);
+			add t to: acc_heures;
+			add one_of(intersection).location to: acc_lieux;
+			add (flip(part_accidents_pompiers) ? "pompiers" : "SAMU") to: acc_types;
+		}
 
-		// --- 5.7 Circulation de fond
+		// --- 5.6 Scénarios qui modifient la voirie
+		nb_routes_osm_travaux <- route count each.en_travaux_osm;
+		nb_routes_interdites <- route count each.interdit_voitures;
+		ask (route where each.en_travaux_osm) { fermee <- true; }    // chantiers réels renseignés dans OSM
+		list<route> axes <- route where (each.categorie in grands_axes and not each.fermee);
+		if (empty(axes)) { axes <- list(route); }
+		float rayon_centre <- 0.35 * min(world.shape.width, world.shape.height);
+		list<route> axes_centraux <- axes where ((each distance_to world.location) < rayon_centre);
+		if (empty(axes_centraux)) { axes_centraux <- axes; }
+
+		if (scenario = "Embouteillage") {
+			// zones saturées sur les grands axes du centre : capacité divisée par 5
+			loop times: nb_zones_bouchon {
+				point c <- one_of(axes_centraux).location;
+				add c to: centres_bouchon;
+				ask (route where ((each distance_to c) < rayon_bouchon)) {
+					capacite <- capacite / 5.0;
+					en_bouchon <- true;
+				}
+			}
+			write "Embouteillage : " + (route count each.en_bouchon) + " tronçons saturés";
+		}
+		if (scenario = "Travaux") {
+			// chantiers simulés sur des grands axes du centre : routes fermées à tous
+			loop times: nb_chantiers {
+				point c <- one_of(axes_centraux).location;
+				add c to: centres_chantier;
+				ask (route where ((each distance_to c) < rayon_chantier)) { fermee <- true; }
+			}
+			write "Travaux : " + (route count each.fermee) + " tronçons fermés (dont " + nb_routes_osm_travaux + " en travaux dans OSM)";
+		}
+
+		// --- 5.7 Graphes : voitures (sans routes fermées ni interdites), secours (sans routes fermées)
+		routes_secours <- route where (not each.fermee);
+		routes_voitures <- routes_secours where (not each.interdit_voitures);
+		g_voitures_libre <- directed(as_edge_graph(routes_voitures)) with_weights (routes_voitures as_map (each::each.temps_libre));
+		g_voitures_trafic <- directed(as_edge_graph(routes_voitures)) with_weights (routes_voitures as_map (each::each.temps_trafic));
+		g_secours <- directed(as_edge_graph(routes_secours)) with_weights (routes_secours as_map (each::each.temps_trafic));
+		ask intersection { ouverte <- not empty(entrantes where (not each.fermee)); }
+
+		// --- 5.8 Feux tricolores RÉELS (OSM) : chaque feu est rattaché au carrefour le plus proche.
+		//         Plusieurs feux OSM d'un même carrefour (un par voie d'arrivée) donnent un seul feu.
+		if (avec_feux) {
+			list<intersection> carrefours_feux <- [];
+			loop p over: feux_osm {
+				intersection n <- intersection closest_to p;
+				if (n != nil and (n distance_to p) <= distance_max_feu and not (n in carrefours_feux)) {
+					add n to: carrefours_feux;
+				}
+			}
+			if (empty(carrefours_feux)) {
+				write "ATTENTION : aucun feu tricolore (highway=traffic_signals) dans le fichier OSM : pas de feux.";
+			}
+			ask carrefours_feux {
+				create feu returns: nouveaux { location <- myself.location; decalage <- rnd(0.0, 2 * duree_feu_vert); }
+				feu f <- first(nouveaux);
+				ask entrantes {
+					feu_fin <- f;
+					point a <- shape.points[length(shape.points) - 2];
+					// deux groupes de feux : axe plutôt est-ouest (0) ou plutôt nord-sud (1)
+					groupe <- (abs(point_fin.x - a.x) >= abs(point_fin.y - a.y)) ? 0 : 1;
+				}
+			}
+			write "Feux tricolores : " + length(feux_osm) + " feux dans OSM -> " + length(feu) + " carrefours équipés";
+		}
+
+		// --- 5.9 Circulation et véhicules de secours
 		int nb_voitures <- int(voitures_par_scenario[scenario] * multiplicateur_trafic);
 		create voiture number: nb_voitures;
-		write "Voitures : " + nb_voitures;
-
-		// --- 5.8 Ambulance
-		create ambulance {
-			location <- point_depart;
-			prochaine_mission <- 30.0;   // laisse 30 s à la circulation pour s'installer
+		ask hopital {
+			create vehicule_secours number: ambulances_par_hopital {
+				service <- "SAMU";
+				base <- myself.acces;
+				location <- base;
+			}
 		}
+		// pompiers répartis entre les casernes réelles (la plus centrale en premier)
+		list<caserne> casernes_triees <- caserne sort_by (each distance_to world.location);
+		create vehicule_secours number: nb_pompiers {
+			service <- "pompiers";
+			base <- casernes_triees[int(self) mod length(casernes_triees)].acces;
+			location <- base;
+			vitesse_max <- 60 / 3.6;
+		}
+		write "Voitures : " + nb_voitures + " | ambulances : " + (vehicule_secours count (each.service = "SAMU"))
+			+ " | pompiers : " + nb_pompiers;
+		point_suivi <- world.location;
 	}
 
 	// =====================================================================
 	// 6. DYNAMIQUE GLOBALE
 	// =====================================================================
 	reflex mise_a_jour_routes {
-		ask routes_ouvertes { do mettre_a_jour; }
+		ask routes_secours { do mettre_a_jour; }
 	}
 
-	// le GPS voit le trafic toutes les 30 s
+	// les GPS (voitures "GPS" et secours) voient le trafic toutes les 30 s
 	reflex mise_a_jour_gps when: every(30 #cycles) {
-		g_trafic <- g_trafic with_weights (routes_ouvertes as_map (each::each.temps_trafic));
+		g_voitures_trafic <- g_voitures_trafic with_weights (routes_voitures as_map (each::each.temps_trafic));
+		g_secours <- g_secours with_weights (routes_secours as_map (each::each.temps_trafic));
 	}
 
-	action enregistrer_mission (float duree, float distance) {
-		add duree to: temps_interventions;
-		dernier_temps <- duree;
-		nb_missions <- nb_missions + 1;
-		write "Mission " + nb_missions + " : " + (duree with_precision 2) + " min (référence sans circulation : "
-			+ (temps_reference with_precision 2) + " min, retard : " + ((duree - temps_reference) with_precision 2) + " min)";
+	reflex nouvel_accident when: prochain_accident < length(acc_heures) and time >= acc_heures[prochain_accident] {
+		point p <- acc_lieux[prochain_accident];
+		intersection n <- intersection closest_to p;
+		if (not n.ouverte) { n <- (intersection where each.ouverte) closest_to p; }
+		string s <- acc_types[prochain_accident];
+		if (s = "pompiers" and nb_pompiers = 0) { s <- "SAMU"; }
+		if (s = "SAMU" and (vehicule_secours count (each.service = "SAMU")) = 0) { s <- "pompiers"; }
+		create accident {
+			location <- n.location;
+			service_demande <- s;
+			heure_appel <- time;
+		}
+		nb_accidents <- nb_accidents + 1;
+		prochain_accident <- prochain_accident + 1;
+	}
+
+	// la caméra de suivi suit un véhicule de secours en mission
+	reflex suivi {
+		bool changer <- (vehicule_suivi = nil);
+		if (not changer) { changer <- not vehicule_suivi.en_mission; }
+		if (changer) {
+			list<vehicule_secours> actifs <- vehicule_secours where each.en_mission;
+			vehicule_suivi <- empty(actifs) ? nil : first(actifs);
+		}
+		if (vehicule_suivi != nil) { point_suivi <- vehicule_suivi.location; }
+	}
+
+	action enregistrer_arrivee (string s, float d) {
+		if (s = "SAMU") { add d to: arrivee_samu; } else { add d to: arrivee_pompiers; }
+	}
+
+	action enregistrer_patient (string s, string hop, float arrivee, float total) {
+		if (s = "SAMU") { add total to: total_samu; } else { add total to: total_pompiers; }
+		nb_patients_hopital <- nb_patients_hopital + 1;
+		write "[" + string(current_date) + "] " + s + " -> " + hop + " : sur place en " + (arrivee with_precision 1)
+			+ " min, à l'hôpital en " + (total with_precision 1) + " min";
 		if (sauver_csv) {
-			save [scenario, nb_missions, duree, temps_reference, duree - temps_reference, distance, strategie_ambulance]
-				to: "../results/missions_ambulances.csv" format: "csv" rewrite: false;
+			save [scenario, nb_patients_hopital, s, hop, arrivee, total, string(current_date)]
+				to: "../results/missions_secours.csv" format: "csv" rewrite: false;
 		}
 	}
 }
 
-// =========================================================================
 // AGENTS FIXES
 // =========================================================================
 
@@ -238,6 +412,8 @@ species troncon_osm {
 	string jonction;
 	float vmax_kmh <- 50.0;
 	int voies <- 1;
+	bool en_travaux_osm <- false;
+	bool interdit_voitures <- false;
 }
 
 species route {
@@ -251,12 +427,21 @@ species route {
 	float facteur_vitesse <- 1.0;
 	float temps_libre <- 1.0;     // s
 	float temps_trafic <- 1.0;    // s
+	point point_fin;
+	intersection noeud_fin;
+	feu feu_fin;                  // feu tricolore au bout de la route (ou nil)
+	int groupe <- 0;              // groupe de feu (0 ou 1)
+	bool fermee <- false;         // travaux
+	bool en_travaux_osm <- false; // highway=construction dans OSM
+	bool interdit_voitures <- false; // access=no / motor_vehicle=no dans OSM
+	bool en_bouchon <- false;
 
 	action initialiser {
 		longueur <- max(1.0, shape.perimeter);
 		capacite <- max(1.0, voies * longueur / 12.0);   // ~ 1 véhicule tous les 12 m par voie
 		temps_libre <- longueur / vmax;
 		temps_trafic <- temps_libre;
+		point_fin <- last(shape.points);
 	}
 
 	// règle locale (loi BPR) : la vitesse ne dépend que de la charge de CETTE route
@@ -269,14 +454,34 @@ species route {
 	}
 
 	aspect defaut {
-		// gris = vide, vert = fluide, jaune = ralenti, rouge = bloqué
+		// gris = vide, vert = fluide, jaune = ralenti, rouge = bloqué, magenta = fermé,
+		// bleu foncé = interdit aux voitures (ouvert aux secours)
 		float r <- min(1.0, (1.0 - facteur_vitesse) * 2.0);
 		rgb c <- (charge_prec = 0) ? rgb(90, 90, 90) : rgb(int(255 * min(1.0, 2 * r)), int(255 * min(1.0, 2 - 2 * r)), 0);
-		draw shape color: c width: (categorie in grands_axes) ? 2.5 : 1.2;
+		if (interdit_voitures) { c <- rgb(60, 60, 160); }
+		if (fermee) { c <- #magenta; }
+		draw shape color: c width: fermee ? 4.0 : ((categorie in grands_axes) ? 2.5 : 1.2);
 	}
 }
 
-species intersection { }
+species intersection {
+	list<route> entrantes <- [];
+	bool ouverte <- true;
+}
+
+species feu {
+	float decalage <- 0.0;
+	int phase <- 0;    // groupe qui a le vert : 0 (est-ouest) ou 1 (nord-sud)
+
+	reflex changer {
+		phase <- int((time + decalage) / duree_feu_vert) mod 2;
+	}
+
+	aspect defaut {
+		draw circle(5.0) at: location + {-4.0, 0.0} color: (phase = 0) ? #lime : #red border: #black;
+		draw circle(5.0) at: location + {4.0, 0.0} color: (phase = 1) ? #lime : #red border: #black;
+	}
+}
 
 species batiment {
 	aspect defaut {
@@ -290,11 +495,36 @@ species hopital {
 	int nb_patients <- 0;
 
 	aspect defaut {
-		float t <- (self = hopital_cible) ? 45.0 : 25.0;
-		draw circle(t) at: location color: #white border: #red;
-		draw rectangle(t * 1.2, t * 0.35) at: location color: #red;
-		draw rectangle(t * 0.35, t * 1.2) at: location color: #red;
-		draw nom + " (" + nb_patients + " patients)" at: location + {t + 5.0, -t / 2} color: #white;
+		draw circle(35.0) at: location color: #white border: #red;
+		draw rectangle(42.0, 12.0) at: location color: #red;
+		draw rectangle(12.0, 42.0) at: location color: #red;
+		draw nom + " (" + nb_patients + " patients)" at: location + {40.0, -20.0} color: #white;
+	}
+}
+
+species caserne {
+	string nom;
+	point acces;
+
+	aspect defaut {
+		draw square(50.0) at: location color: #red border: #yellow;
+		draw "🚒" at: location + {-12.0, 10.0} color: #white font: font("SansSerif", 22, #plain);
+		draw nom at: location + {35.0, -20.0} color: #orange;
+	}
+}
+
+species accident {
+	string service_demande;   // "SAMU" ou "pompiers"
+	float heure_appel;
+	vehicule_secours pris_par;
+	bool secours_sur_place <- false;
+
+	aspect defaut {
+		rgb c <- (service_demande = "pompiers") ? #orange : #yellow;
+		draw triangle(34.0) color: c border: #red;
+		draw "!" at: location + {-3.0, 8.0} color: #red font: font("SansSerif", 18, #bold);
+		draw (secours_sur_place ? "prise en charge" : ((pris_par = nil) ? "en attente" : "secours en route"))
+			at: location + {22.0, 0.0} color: c;
 	}
 }
 
@@ -305,65 +535,90 @@ species hopital {
 species vehicule skills: [moving] {
 	float vitesse_max <- 50 / 3.6;   // m/s
 	float sensibilite <- 1.0;        // 1 = subit toute la congestion, 0 = aucune
+	bool prioritaire <- false;       // véhicule de secours
 	point cible;
 	bool recalcul <- true;
 	int bloque <- 0;
-	float vitesse_voulue <- 0.0;     // calculée par calculer_vitesse
-	float dernier_pas <- 0.0;        // distance parcourue au dernier appel de avancer
+	bool attente_feu <- false;
+	float vitesse_voulue <- 0.0;
+	float dernier_pas <- 0.0;        // distance parcourue au dernier pas
 
 	// vitesse décidée localement, à partir de la seule route où se trouve l'agent
 	action calculer_vitesse {
 		float v <- vitesse_max;
 		if (current_edge != nil) {
 			route r <- route(current_edge);
-			v <- min(v, r.vmax) * (1.0 - sensibilite * (1.0 - r.facteur_vitesse));
+			float limite <- prioritaire ? r.vmax * 1.3 : r.vmax;   // les secours peuvent dépasser la limite
+			v <- min(v, limite) * (1.0 - sensibilite * (1.0 - r.facteur_vitesse));
 		}
 		vitesse_voulue <- max(0.5, v);
 	}
 
-	// avance vers la cible et se déclare sur la route empruntée
+	// avance vers la cible, respecte les feux et se déclare sur la route empruntée.
+	// move_weights = longueur réelle : le déplacement se fait à la vitesse demandée
+	// (les poids "temps" du graphe ne servent qu'à choisir l'itinéraire)
 	action avancer (graph reseau) {
 		point avant <- location;
-		do goto target: cible on: reseau speed: vitesse_voulue recompute_path: recalcul;
-		recalcul <- false;
+		bool rouge <- false;
 		if (current_edge != nil) {
 			route r <- route(current_edge);
-			r.charge <- r.charge + 1.0;
+			if (r.feu_fin != nil and r.feu_fin.phase != r.groupe and (location distance_to r.point_fin) < 15.0) {
+				rouge <- true;
+			}
+		}
+		attente_feu <- rouge and not prioritaire;
+		if (rouge and prioritaire) { vitesse_voulue <- vitesse_voulue * 0.4; }   // passe au rouge prudemment
+		if (not attente_feu) {
+			do goto target: cible on: reseau speed: vitesse_voulue recompute_path: recalcul move_weights: poids_longueur;
+			recalcul <- false;
+		}
+		if (current_edge != nil) {
+			route r2 <- route(current_edge);
+			r2.charge <- r2.charge + 1.0;
 		}
 		dernier_pas <- avant distance_to location;
 	}
 }
 
 species voiture parent: vehicule {
-	string strategie;     // "habitude" ou "GPS"
+	string strategie;        // "habitude" ou "GPS"
+	bool mamie <- false;     // ne comprend pas qu'il faut se ranger
+	bool se_range <- false;
 	float depart <- 0.0;
 
 	init {
 		strategie <- flip(part_gps) ? "GPS" : "habitude";
-		vitesse_max <- rnd(40.0, 55.0) / 3.6;
+		mamie <- flip(part_mamies);
+		vitesse_max <- (mamie ? rnd(25.0, 35.0) : rnd(40.0, 55.0)) / 3.6;
 		location <- one_of(intersection).location;
 		depart <- rnd(0.0, 60.0);
 	}
 
-	// une partie des voitures traverse l'itinéraire de l'ambulance (axe fréquenté)
 	reflex choisir_destination when: cible = nil and time >= depart {
-		cible <- (flip(part_vers_itineraire) and not empty(points_itineraire))
-			? one_of(points_itineraire) : one_of(intersection).location;
+		cible <- one_of(intersection).location;
 		recalcul <- true;
 	}
 
 	reflex rouler when: cible != nil {
 		do calculer_vitesse;
-		// interaction locale : une ambulance en mission à moins de 50 m -> on se range
-		if (not empty((ambulance at_distance 50.0) where each.en_mission)) { vitesse_voulue <- vitesse_voulue * 0.2; }
+		// interaction locale : sirène à moins de 40 m -> on se range (sauf les "mamies")
+		se_range <- false;
+		if (not empty((vehicule_secours at_distance 40.0) where each.en_mission)) {
+			if (mamie) {
+				vitesse_voulue <- vitesse_voulue * 0.6;
+			} else {
+				se_range <- true;
+				vitesse_voulue <- vitesse_voulue * 0.1;
+			}
+		}
 		if (strategie = "GPS" and (cycle mod 60 = 0)) { recalcul <- true; }
-		do avancer(reseau: (strategie = "GPS") ? g_trafic : g_libre);
+		do avancer(reseau: (strategie = "GPS") ? g_voitures_trafic : g_voitures_libre);
 		if ((location distance_to cible) < 1.0) {
 			cible <- nil;
 			depart <- time + rnd(5.0, 60.0);
-		} else if (dernier_pas < 0.01) {
+		} else if (dernier_pas < 0.01 and not attente_feu) {
 			bloque <- bloque + 1;
-			if (bloque > 30) {   // destination inaccessible (sens uniques)
+			if (bloque > 60) {   // destination inaccessible (sens uniques, travaux)
 				location <- one_of(intersection).location;
 				cible <- nil;
 				bloque <- 0;
@@ -374,74 +629,165 @@ species voiture parent: vehicule {
 	}
 
 	aspect defaut {
-		draw rectangle(8.0, 4.0) rotate: heading color: (strategie = "GPS") ? #yellow : rgb(255, 240, 200);
+		// une voiture qui se range est dessinée décalée sur le côté droit
+		point decal <- se_range ? {cos(heading + 90) * 6.0, sin(heading + 90) * 6.0} : {0.0, 0.0};
+		rgb c <- mamie ? #pink : ((strategie = "GPS") ? #yellow : rgb(255, 240, 200));
+		draw rectangle(8.0, 4.0) at: location + decal rotate: heading color: c;
 	}
 }
 
-species ambulance parent: vehicule {
-	string etat <- "attente";        // attente, mission
-	bool en_mission <- false update: etat = "mission";
-	float debut_mission <- 0.0;
-	float distance_mission <- 0.0;
-	float prochaine_mission <- 0.0;
+species vehicule_secours parent: vehicule {
+	string service;                  // "SAMU" ou "pompiers"
+	string etat <- "disponible";     // disponible, vers_accident, sur_place, vers_hopital, retour_base
+	bool en_mission <- false update: etat in ["vers_accident", "vers_hopital"];
+	bool patient_a_bord <- false;
+	point base;
+	accident mission;
+	hopital hopital_dest;
+	float heure_appel_mission <- 0.0;
+	float arrivee_mission <- 0.0;
+	float fin_sur_place <- 0.0;
 	list<point> trace <- [];
+	image_file icone_amb_vide <- image_file("../includes/ambulance_vide.png");
+	image_file icone_pomp_vide <- image_file("../includes/pompier_vide.png");
 
 	init {
+		prioritaire <- true;
 		vitesse_max <- 70 / 3.6;
-		sensibilite <- sensibilite_ambulance;
+		sensibilite <- sensibilite_secours;
 	}
 
-	// chaque mission part du même point et vise le même hôpital
-	reflex partir when: etat = "attente" and time >= prochaine_mission {
-		location <- point_depart;
-		cible <- hopital_cible.acces;
-		recalcul <- true;
-		etat <- "mission";
-		debut_mission <- time;
-		distance_mission <- 0.0;
-		trace <- [location];
-		bloque <- 0;
+	// choix décentralisé : chaque véhicule libre prend l'accident non attribué le plus proche.
+	// Les pompiers qui rentrent à la caserne peuvent être redirigés.
+	reflex choisir_mission when: etat = "disponible" or (service = "pompiers" and etat = "retour_base") {
+		list<accident> libres <- accident where (each.pris_par = nil and each.service_demande = service);
+		if (not empty(libres)) {
+			mission <- libres closest_to self;
+			mission.pris_par <- self;
+			heure_appel_mission <- mission.heure_appel;
+			etat <- "vers_accident";
+			cible <- mission.location;
+			recalcul <- true;
+			trace <- [location];
+			bloque <- 0;
+		}
 	}
 
-	reflex rouler when: etat = "mission" {
-		// "itinéraire fixe" : chemin le plus rapide à vide, jamais recalculé
-		// "GPS adaptatif" : recalcule avec le trafic toutes les 30 s
-		if (strategie_ambulance = "GPS adaptatif" and (cycle mod 30 = 0)) { recalcul <- true; }
+	reflex rouler when: etat in ["vers_accident", "vers_hopital", "retour_base"] {
+		if (cycle mod 30 = 0) { recalcul <- true; }   // GPS : itinéraire recalculé avec le trafic
 		do calculer_vitesse;
-		do avancer(reseau: (strategie_ambulance = "GPS adaptatif") ? g_trafic : g_libre);
-		distance_mission <- distance_mission + dernier_pas;
-		if (cycle mod 3 = 0) { add location to: trace; }
-		if ((location distance_to cible) < 1.0) {
-			hopital_cible.nb_patients <- hopital_cible.nb_patients + 1;
-			ask world { do enregistrer_mission(duree: (time - myself.debut_mission) / 60.0, distance: myself.distance_mission); }
-			etat <- "attente";
-			cible <- nil;
-			prochaine_mission <- time + delai_entre_missions;
-		} else if (dernier_pas < 0.01) {
-			bloque <- bloque + 1;
-			if (bloque > 60) {
-				write "Ambulance bloquée : mission annulée.";
-				etat <- "attente";
-				cible <- nil;
-				prochaine_mission <- time + delai_entre_missions;
+		// interaction locale : voitures juste devant sur la même route
+		if (en_mission and current_edge != nil) {
+			route r <- route(current_edge);
+			list<voiture> devant <- (voiture at_distance 25.0) where (each.current_edge = current_edge
+				and not each.se_range and (each.location distance_to r.point_fin) < (location distance_to r.point_fin));
+			if (not empty(devant where each.mamie)) {
+				vitesse_voulue <- vitesse_voulue * 0.35;   // une "mamie" ne se range pas : on reste derrière
+				nb_gene_mamie <- nb_gene_mamie + 1;
+			} else if (not empty(devant)) {
+				vitesse_voulue <- vitesse_voulue * 0.7;    // la voiture est en train de se ranger
 			}
+		}
+		do avancer(reseau: g_secours);
+		if (en_mission and (cycle mod 3 = 0)) { add location to: trace; }
+		if ((location distance_to cible) < 1.0) {
+			do arrivee;
+		} else if (dernier_pas < 0.01 and not attente_feu) {
+			bloque <- bloque + 1;
+			if (bloque > 60) { do abandon; }
 		} else {
 			bloque <- 0;
 		}
 	}
 
+	reflex prise_en_charge when: etat = "sur_place" and time >= fin_sur_place {
+		ask mission { do die; }
+		mission <- nil;
+		patient_a_bord <- true;
+		do choisir_hopital;
+		if (hopital_dest = nil) {
+			do abandon;
+		} else {
+			etat <- "vers_hopital";
+			cible <- hopital_dest.acces;
+			recalcul <- true;
+			trace <- [location];
+		}
+	}
+
+	// l'hôpital le plus rapide à rejoindre avec le trafic actuel
+	action choisir_hopital {
+		hopital_dest <- nil;
+		float meilleur <- -1.0;
+		loop h over: hopital {
+			path p <- path_between(g_secours, location, h.acces);
+			if (p != nil and not empty(p.edges)) {
+				float tps <- sum(list<route>(p.edges) collect each.temps_trafic);
+				if (meilleur < 0 or tps < meilleur) { meilleur <- tps; hopital_dest <- h; }
+			}
+		}
+	}
+
+	action arrivee {
+		if (etat = "vers_accident") {
+			arrivee_mission <- (time - heure_appel_mission) / 60.0;
+			ask world { do enregistrer_arrivee(s: myself.service, d: myself.arrivee_mission); }
+			mission.secours_sur_place <- true;
+			etat <- "sur_place";
+			fin_sur_place <- time + duree_sur_place;
+			cible <- nil;
+		} else if (etat = "vers_hopital") {
+			hopital_dest.nb_patients <- hopital_dest.nb_patients + 1;
+			ask world {
+				do enregistrer_patient(s: myself.service, hop: myself.hopital_dest.nom,
+					arrivee: myself.arrivee_mission, total: (time - myself.heure_appel_mission) / 60.0);
+			}
+			patient_a_bord <- false;
+			trace <- [];
+			if (service = "SAMU") {
+				base <- hopital_dest.acces;     // l'ambulance reste disponible à cet hôpital
+				etat <- "disponible";
+				cible <- nil;
+			} else {
+				etat <- "retour_base";          // les pompiers rentrent à la caserne
+				cible <- base;
+				recalcul <- true;
+			}
+		} else {
+			etat <- "disponible";
+			cible <- nil;
+		}
+	}
+
+	// destination inaccessible : mission annulée
+	action abandon {
+		write service + " : destination inaccessible, mission annulée.";
+		nb_echecs <- nb_echecs + 1;
+		if (mission != nil) { ask mission { do die; } }
+		mission <- nil;
+		patient_a_bord <- false;
+		trace <- [];
+		location <- base;
+		etat <- "disponible";
+		cible <- nil;
+		bloque <- 0;
+	}
+
 	aspect defaut {
 		if (length(trace) > 1) {
-			draw polyline(trace + [location]) color: #white width: 4.0;   // chemin déjà parcouru
+			draw polyline(trace + [location]) color: patient_a_bord ? #deepskyblue : #tomato width: 3.0;
 		}
-		bool clignote <- en_mission and (cycle mod 2 = 0);
-		draw circle(30.0) color: rgb(0, 120, 255, 60) border: #white;     // halo pour la repérer
-		draw circle(16.0) color: clignote ? #blue : #white border: #red;
-		draw rectangle(20.0, 6.0) color: #red;
-		draw rectangle(6.0, 20.0) color: #red;
+		// rouge = vide, bleu = patient à bord
+		rgb c <- patient_a_bord ? #blue : #red;
 		if (en_mission) {
-			draw "AMBULANCE " + int((time - debut_mission) / 60) + " min " + (int(time - debut_mission) mod 60) + " s"
-				at: location + {35.0, 0.0} color: #white;
+			draw circle(28.0) color: rgb(255, 255, 255, 40) border: (cycle mod 2 = 0) ? #blue : #red;   // gyrophare
+		}
+		if (service = "SAMU") {
+			draw circle(26.0) color: patient_a_bord ? rgb(0, 80, 255, 120) : rgb(255, 0, 0, 120);
+			draw icone_amb_vide size: {50.0, 50.0};
+		} else {
+			draw circle(26.0) color: patient_a_bord ? rgb(0, 80, 255, 120) : rgb(255, 0, 0, 120);
+			draw icone_pomp_vide size: {50.0, 50.0};
 		}
 	}
 }
@@ -454,56 +800,105 @@ species ambulance parent: vehicule {
 experiment Base virtual: true type: gui {
 	parameter "Fichier OSM" var: fichier_osm category: "Données";
 	parameter "Multiplicateur de trafic" var: multiplicateur_trafic init: 1.0 min: 0.0 max: 5.0 category: "Circulation";
-	parameter "Part des voitures qui croisent l'itinéraire" var: part_vers_itineraire init: 0.5 min: 0.0 max: 1.0 category: "Circulation";
 	parameter "Part de conducteurs avec GPS" var: part_gps init: 0.3 min: 0.0 max: 1.0 category: "Circulation";
-	parameter "Stratégie de l'ambulance" var: strategie_ambulance init: "itinéraire fixe" among: ["itinéraire fixe", "GPS adaptatif"] category: "Ambulance";
-	parameter "Sensibilité aux bouchons (0 à 1)" var: sensibilite_ambulance init: 0.6 min: 0.0 max: 1.0 category: "Ambulance";
-	parameter "Pause entre deux missions (s)" var: delai_entre_missions init: 60.0 min: 0.0 max: 3600.0 category: "Ambulance";
-	parameter "Enregistrer les missions (CSV)" var: sauver_csv init: true category: "Ambulance";
+	parameter "Part de « mamies » (ne se rangent pas)" var: part_mamies init: 0.1 min: 0.0 max: 1.0 category: "Circulation";
+	parameter "Feux tricolores" var: avec_feux init: true category: "Circulation";
+	parameter "Durée du feu vert (s)" var: duree_feu_vert init: 30.0 min: 5.0 max: 120.0 category: "Circulation";
+	parameter "Ambulances par hôpital" var: ambulances_par_hopital init: 1 min: 0 max: 10 category: "Secours";
+	parameter "Camions de pompiers" var: nb_pompiers init: 2 min: 0 max: 10 category: "Secours";
+	parameter "Accidents par heure" var: accidents_par_heure init: 20.0 min: 1.0 max: 200.0 category: "Secours";
+	parameter "Part d'accidents graves (pompiers)" var: part_accidents_pompiers init: 0.4 min: 0.0 max: 1.0 category: "Secours";
+	parameter "Sensibilité des secours aux bouchons" var: sensibilite_secours init: 0.5 min: 0.0 max: 1.0 category: "Secours";
+	parameter "Enregistrer les missions (CSV)" var: sauver_csv init: true category: "Secours";
 
 	output {
 		display "Ville" type: opengl background: rgb(20, 20, 30) {
 			species batiment aspect: defaut refresh: false;
 			species route aspect: defaut;
-			graphics "itineraire" {
-				// itinéraire suivi par l'ambulance (le même dans tous les scénarios)
-				draw itineraire_reference.shape color: rgb(0, 255, 255, 120) width: 8.0;
-				draw circle(30.0) at: point_depart color: #yellow border: #red;
-				draw "DÉPART" at: point_depart + {35.0, 0.0} color: #yellow;
+			species feu aspect: defaut;
+			graphics "zones" {
+				loop c over: centres_bouchon {
+					draw circle(rayon_bouchon) at: c color: rgb(255, 120, 0, 50) border: #orange;
+					draw "EMBOUTEILLAGE" at: c color: #orange;
+				}
+				loop c over: centres_chantier {
+					draw circle(rayon_chantier) at: c color: rgb(255, 0, 255, 50) border: #magenta;
+					draw "TRAVAUX" at: c color: #magenta;
+				}
 			}
 			species hopital aspect: defaut;
+			species caserne aspect: defaut;
+			species accident aspect: defaut;
 			species voiture aspect: defaut;
-			species ambulance aspect: defaut;
+			species vehicule_secours aspect: defaut;
 			graphics "legende" {
 				float x <- world.shape.width * 0.02;
 				float y <- world.shape.height * 0.04;
 				float h <- world.shape.height * 0.03;
 				draw scenario + "  |  " + current_date.hour + "h" + ((current_date.minute < 10) ? "0" : "") + current_date.minute
 					+ ((current_date.second < 10) ? ":0" : ":") + current_date.second at: {x, y} color: #white;
-				draw "Cyan : itinéraire de l'ambulance. Blanc : trajet déjà parcouru." at: {x, y + h} color: #cyan;
+				draw "Secours : rouge = vide, bleu = patient à bord. Voitures roses = « mamies »." at: {x, y + h} color: #white;
+				draw "Routes : magenta = fermée (travaux), bleu foncé = interdite aux voitures (OSM)." at: {x, y + 2 * h} color: #lightgray;
 			}
 		}
-		display "Temps moyen" refresh: every(10 #cycles) {
-			chart "Temps moyen d'intervention (min)" type: histogram {
-				data "temps moyen" value: empty(temps_interventions) ? 0.0 : mean(temps_interventions) color: #blue;
+
+		// Caméra qui suit le véhicule de secours en mission.
+		// Si votre version de GAMA refuse la ligne "camera", supprimez ce display entier.
+		display "Suivi du véhicule de secours" type: opengl background: rgb(20, 20, 30) {
+			camera "default" location: {point_suivi.x, point_suivi.y, 500.0} target: {point_suivi.x, point_suivi.y, 0.0} dynamic: true;
+			species batiment aspect: defaut refresh: false;
+			species route aspect: defaut;
+			species feu aspect: defaut;
+			species hopital aspect: defaut;
+			species caserne aspect: defaut;
+			species accident aspect: defaut;
+			species voiture aspect: defaut;
+			species vehicule_secours aspect: defaut;
+		}
+
+		display "Temps d'intervention" refresh: every(10 #cycles) {
+			chart "Temps moyen (min)" type: histogram position: {0, 0} size: {1.0, 0.5} {
+				data "SAMU : arrivée sur place" value: empty(arrivee_samu) ? 0.0 : mean(arrivee_samu) color: #red;
+				data "SAMU : patient à l'hôpital" value: empty(total_samu) ? 0.0 : mean(total_samu) color: #blue;
+				data "Pompiers : arrivée sur place" value: empty(arrivee_pompiers) ? 0.0 : mean(arrivee_pompiers) color: #orange;
+				data "Pompiers : patient à l'hôpital" value: empty(total_pompiers) ? 0.0 : mean(total_pompiers) color: #darkblue;
+			}
+			chart "Évolution du temps moyen d'arrivée sur place (min)" type: series position: {0, 0.5} size: {1.0, 0.5} {
+				data "SAMU" value: empty(arrivee_samu) ? 0.0 : mean(arrivee_samu) color: #red;
+				data "Pompiers" value: empty(arrivee_pompiers) ? 0.0 : mean(arrivee_pompiers) color: #orange;
 			}
 		}
 		monitor "Scénario" value: scenario;
-		monitor "Missions terminées" value: nb_missions;
-		monitor "Longueur de l'itinéraire (m)" value: int(longueur_itineraire);
-		monitor "Référence sans circulation (min)" value: temps_reference with_precision 2;
-		monitor "Temps moyen (min)" value: (empty(temps_interventions) ? 0.0 : mean(temps_interventions)) with_precision 2;
-		monitor "Pire mission (min)" value: (empty(temps_interventions) ? 0.0 : max(temps_interventions)) with_precision 2;
-		monitor "Retard moyen (min)" value: (empty(temps_interventions) ? 0.0 : mean(temps_interventions) - temps_reference) with_precision 2;
-		monitor "Voitures" value: length(voiture);
+		monitor "Accidents" value: nb_accidents;
+		monitor "Accidents en attente d'un véhicule" value: accident count (each.pris_par = nil);
+		monitor "Patients arrivés à l'hôpital" value: nb_patients_hopital;
+		monitor "SAMU : arrivée moyenne (min)" value: (empty(arrivee_samu) ? 0.0 : mean(arrivee_samu)) with_precision 2;
+		monitor "Pompiers : arrivée moyenne (min)" value: (empty(arrivee_pompiers) ? 0.0 : mean(arrivee_pompiers)) with_precision 2;
+		monitor "Temps moyen jusqu'à l'hôpital (min)" value: (empty(total_samu + total_pompiers) ? 0.0 : mean(total_samu + total_pompiers)) with_precision 2;
+		monitor "Secondes perdues derrière une « mamie »" value: nb_gene_mamie;
+		monitor "Missions annulées" value: nb_echecs;
+		monitor "Routes en travaux dans OSM" value: nb_routes_osm_travaux;
+		monitor "Routes interdites aux voitures (OSM)" value: nb_routes_interdites;
 	}
 }
 
 // ---------- Un scénario par expérience ----------
+// Vitesse : réglez-la avec le curseur de GAMA (aucune limite dans le code).
 experiment Scenario_1_Sans_Circulation parent: Base type: gui {
 	parameter "Scénario" var: scenario init: "Sans circulation" read_only: true category: "Scénario";
 }
 
 experiment Scenario_2_Circulation_Normale parent: Base type: gui {
 	parameter "Scénario" var: scenario init: "Circulation normale" read_only: true category: "Scénario";
+}
+
+experiment Scenario_3_Embouteillage parent: Base type: gui {
+	parameter "Scénario" var: scenario init: "Embouteillage" read_only: true category: "Scénario";
+	parameter "Zones d'embouteillage" var: nb_zones_bouchon init: 3 min: 1 max: 10 category: "Scénario";
+}
+
+experiment Scenario_4_Travaux parent: Base type: gui {
+	parameter "Scénario" var: scenario init: "Travaux" read_only: true category: "Scénario";
+	parameter "Nombre de chantiers" var: nb_chantiers init: 2 min: 1 max: 10 category: "Scénario";
+	parameter "Rayon d'un chantier (m)" var: rayon_chantier init: 100.0 min: 20.0 max: 500.0 category: "Scénario";
 }

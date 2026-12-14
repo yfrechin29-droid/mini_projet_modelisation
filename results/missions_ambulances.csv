@@ -1,0 +1,1392 @@
+scenario,nb_missions,amb,hop,duree,retard,distance,string(current_date)
+Sans circulation,1,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1060.351471752936,2025-03-10 08:00:28
+Sans circulation,2,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1751.369837216619,2025-03-10 08:01:18
+Sans circulation,3,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,251.31073698451002,2025-03-10 08:01:52
+Sans circulation,4,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1670.7111154874096,2025-03-10 08:02:42
+Sans circulation,5,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,346.22504873231946,2025-03-10 08:03:16
+Sans circulation,6,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1001.7625250678044,2025-03-10 08:04:02
+Sans circulation,7,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,202.4879816508801,2025-03-10 08:04:34
+Sans circulation,8,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,412.2075793534055,2025-03-10 08:05:10
+Sans circulation,9,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,965.7622641937833,2025-03-10 08:05:48
+Sans circulation,10,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,260.765873093879,2025-03-10 08:06:22
+Sans circulation,11,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,533.3445848782305,2025-03-10 08:07:00
+Sans circulation,12,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,471.1173990383528,2025-03-10 08:07:36
+Sans circulation,13,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,575.697259808314,2025-03-10 08:08:16
+Sans circulation,14,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1000.5294464318254,2025-03-10 08:09:02
+Sans circulation,15,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,946.6367635925725,2025-03-10 08:09:46
+Sans circulation,16,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1431.2380355421642,2025-03-10 08:10:38
+Sans circulation,17,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,432.86568369940187,2025-03-10 08:11:14
+Sans circulation,18,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,293.68512123318743,2025-03-10 08:11:48
+Sans circulation,19,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,380.30481569894977,2025-03-10 08:12:24
+Sans circulation,20,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,817.8539610637719,2025-03-10 08:13:06
+Sans circulation,21,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,746.822751978754,2025-03-10 08:13:46
+Sans circulation,22,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,563.4900734423023,2025-03-10 08:14:24
+Sans circulation,23,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,429.4666981470673,2025-03-10 08:14:58
+Sans circulation,24,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,380.30466352176694,2025-03-10 08:15:34
+Sans circulation,25,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,346.22504873231946,2025-03-10 08:16:08
+Sans circulation,26,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1016.4301661720165,2025-03-10 08:16:54
+Sans circulation,27,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,241.38988324645902,2025-03-10 08:17:28
+Sans circulation,28,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,368.67507700515137,2025-03-10 08:18:02
+Sans circulation,29,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,528.8649955171093,2025-03-10 08:18:40
+Sans circulation,30,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,643.467519113603,2025-03-10 08:19:18
+Sans circulation,31,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1476.8544244157542,2025-03-10 08:20:14
+Sans circulation,32,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1426.4290501999717,2025-03-10 08:21:00
+Sans circulation,33,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,262.3514151122719,2025-03-10 08:21:34
+Sans circulation,34,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1666.671558631292,2025-03-10 08:22:24
+Sans circulation,35,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1762.6336819553355,2025-03-10 08:23:14
+Sans circulation,36,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,728.5633508509706,2025-03-10 08:23:54
+Sans circulation,37,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,473.3057779400348,2025-03-10 08:24:30
+Sans circulation,38,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1251.2972107709927,2025-03-10 08:25:12
+Sans circulation,39,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,443.1218957401954,2025-03-10 08:25:46
+Sans circulation,40,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1585.6894790879433,2025-03-10 08:26:34
+Sans circulation,41,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,844.1944397346509,2025-03-10 08:27:16
+Sans circulation,42,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1046.428065902036,2025-03-10 08:28:02
+Sans circulation,43,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,838.065182662116,2025-03-10 08:28:44
+Sans circulation,44,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,893.4658930405261,2025-03-10 08:29:30
+Sans circulation,45,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,473.75205284273756,2025-03-10 08:30:06
+Sans circulation,46,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.0,0.0,82.01078117477704,2025-03-10 08:30:36
+Sans circulation,47,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,895.4310566439793,2025-03-10 08:31:20
+Sans circulation,48,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1398.3464181215154,2025-03-10 08:32:14
+Sans circulation,49,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1346.6620274539252,2025-03-10 08:32:58
+Sans circulation,50,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,909.1840842528372,2025-03-10 08:33:44
+Sans circulation,51,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,781.0433541240168,2025-03-10 08:34:28
+Sans circulation,52,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,637.7752795309402,2025-03-10 08:35:08
+Sans circulation,53,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1068.1645638800048,2025-03-10 08:35:48
+Sans circulation,54,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1292.1233952537884,2025-03-10 08:36:38
+Sans circulation,55,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1484.9884837941545,2025-03-10 08:37:34
+Sans circulation,56,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,893.4658930405261,2025-03-10 08:38:20
+Sans circulation,57,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,306.3282295588622,2025-03-10 08:38:54
+Sans circulation,58,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1675.90811337482,2025-03-10 08:39:44
+Sans circulation,59,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,893.6662900944807,2025-03-10 08:40:28
+Sans circulation,60,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,832.3927507472876,2025-03-10 08:41:10
+Sans circulation,61,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,384.78629600789054,2025-03-10 08:41:46
+Sans circulation,62,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,364.59256132125125,2025-03-10 08:42:20
+Sans circulation,63,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,289.83007905944726,2025-03-10 08:42:54
+Sans circulation,64,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1222.8101872499237,2025-03-10 08:43:36
+Sans circulation,65,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1352.5461856707188,2025-03-10 08:44:30
+Sans circulation,66,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,953.5758268673766,2025-03-10 08:45:16
+Sans circulation,67,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1067.3232566990303,2025-03-10 08:45:56
+Sans circulation,68,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,566.8499616388457,2025-03-10 08:46:34
+Sans circulation,69,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,549.2775365706898,2025-03-10 08:47:12
+Sans circulation,70,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1698.4006285836463,2025-03-10 08:48:02
+Sans circulation,71,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1762.6356230855863,2025-03-10 08:48:52
+Sans circulation,72,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,414.81026982005034,2025-03-10 08:49:28
+Sans circulation,73,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,371.5316340029057,2025-03-10 08:50:04
+Sans circulation,74,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1206.8709508887878,2025-03-10 08:50:46
+Sans circulation,75,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1788.0006313864228,2025-03-10 08:51:36
+Sans circulation,76,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,424.56256933153566,2025-03-10 08:52:10
+Sans circulation,77,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,704.1652602450863,2025-03-10 08:52:50
+Sans circulation,78,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,1017.7957567276582,2025-03-10 08:53:28
+Sans circulation,79,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1473.3262122520587,2025-03-10 08:54:24
+Sans circulation,80,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,732.1200983788088,2025-03-10 08:55:02
+Sans circulation,81,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,335.45336348087295,2025-03-10 08:55:36
+Sans circulation,82,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,860.5397795156283,2025-03-10 08:56:20
+Sans circulation,83,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,207.74421446637592,2025-03-10 08:56:52
+Sans circulation,84,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1051.551347336816,2025-03-10 08:57:38
+Sans circulation,85,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,250.54192908312132,2025-03-10 08:58:12
+Sans circulation,86,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,788.8158596209785,2025-03-10 08:58:54
+Sans circulation,87,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1320.144702011501,2025-03-10 08:59:38
+Sans circulation,88,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1043.7797377932568,2025-03-10 09:00:24
+Sans circulation,89,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,569.0212169992068,2025-03-10 09:01:04
+Sans circulation,90,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1015.7506581884946,2025-03-10 09:01:50
+Sans circulation,91,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1572.4020010560032,2025-03-10 09:02:46
+Sans circulation,92,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1737.523314857464,2025-03-10 09:03:36
+Sans circulation,93,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,158.41731849363873,2025-03-10 09:04:08
+Sans circulation,94,ambulance0,Hôpital Morvan,0.0,0.0,22.978091699249113,2025-03-10 09:04:38
+Sans circulation,95,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,110.79305479404118,2025-03-10 09:05:10
+Sans circulation,96,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,349.47056313125586,2025-03-10 09:05:46
+Sans circulation,97,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,596.0913584715156,2025-03-10 09:06:24
+Sans circulation,98,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,390.87215242891915,2025-03-10 09:06:58
+Sans circulation,99,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,922.1423558915941,2025-03-10 09:07:38
+Sans circulation,100,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,990.0245523835963,2025-03-10 09:08:22
+Sans circulation,101,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,305.7899267533515,2025-03-10 09:08:56
+Sans circulation,102,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1216.2037567078985,2025-03-10 09:09:38
+Sans circulation,103,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1493.9868504596934,2025-03-10 09:10:32
+Sans circulation,104,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1178.9721694594784,2025-03-10 09:11:22
+Sans circulation,105,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,552.1196810761815,2025-03-10 09:12:02
+Sans circulation,106,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1199.118394676014,2025-03-10 09:12:52
+Sans circulation,107,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1097.9496362230377,2025-03-10 09:13:38
+Sans circulation,108,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,989.1418921595196,2025-03-10 09:14:16
+Sans circulation,109,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,296.99109954086487,2025-03-10 09:14:52
+Sans circulation,110,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,567.3413113887357,2025-03-10 09:15:30
+Sans circulation,111,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1721.3258458360922,2025-03-10 09:16:20
+Sans circulation,112,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1457.8256992053389,2025-03-10 09:17:06
+Sans circulation,113,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.0,0.0,47.40973993100596,2025-03-10 09:17:36
+Sans circulation,114,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1210.3492523402151,2025-03-10 09:18:18
+Sans circulation,115,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,834.8421957310792,2025-03-10 09:19:00
+Sans circulation,116,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,764.3708121007807,2025-03-10 09:19:42
+Sans circulation,117,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,214.8692796905374,2025-03-10 09:20:14
+Sans circulation,118,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,455.6254335238525,2025-03-10 09:20:52
+Sans circulation,119,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,812.5605054849702,2025-03-10 09:21:34
+Sans circulation,120,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1000.5294647158781,2025-03-10 09:22:20
+Sans circulation,121,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1068.382635334352,2025-03-10 09:23:02
+Sans circulation,122,ambulance0,Hôpital Morvan,0.0,0.0,22.978091699249113,2025-03-10 09:23:32
+Sans circulation,123,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,633.6754690694672,2025-03-10 09:24:12
+Sans circulation,124,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1049.3164818169528,2025-03-10 09:25:00
+Sans circulation,125,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1078.683634282119,2025-03-10 09:25:46
+Sans circulation,126,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,303.28221690349045,2025-03-10 09:26:20
+Sans circulation,127,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,508.714173490164,2025-03-10 09:26:58
+Sans circulation,128,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,265.2275206014558,2025-03-10 09:27:32
+Sans circulation,129,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,599.6783220113666,2025-03-10 09:28:10
+Sans circulation,130,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1074.5188616218115,2025-03-10 09:28:50
+Sans circulation,131,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1076.03392142749,2025-03-10 09:29:38
+Sans circulation,132,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,957.9863079497088,2025-03-10 09:30:16
+Sans circulation,133,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,362.90501153960196,2025-03-10 09:30:50
+Sans circulation,134,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,581.5467814953853,2025-03-10 09:31:28
+Sans circulation,135,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,595.8261122893252,2025-03-10 09:32:06
+Sans circulation,136,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,684.9354539918324,2025-03-10 09:32:46
+Sans circulation,137,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.0,0.0,103.50216918102942,2025-03-10 09:33:16
+Sans circulation,138,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1636.4165896725192,2025-03-10 09:34:04
+Sans circulation,139,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,600.4599744852989,2025-03-10 09:34:42
+Sans circulation,140,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,936.6090480032394,2025-03-10 09:35:28
+Sans circulation,141,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,883.7869037167089,2025-03-10 09:36:10
+Sans circulation,142,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,474.30168950342227,2025-03-10 09:36:46
+Sans circulation,143,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1644.4588989408617,2025-03-10 09:37:34
+Sans circulation,144,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1081.7060279040466,2025-03-10 09:38:20
+Sans circulation,145,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,426.4050722244172,2025-03-10 09:38:56
+Sans circulation,146,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1016.4285320758652,2025-03-10 09:39:42
+Sans circulation,147,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1366.9754487846844,2025-03-10 09:40:36
+Sans circulation,148,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,903.2295775130224,2025-03-10 09:41:20
+Sans circulation,149,ambulance0,Hôpital Morvan,0.03333333333333333,0.0,159.0873364659752,2025-03-10 09:41:52
+Sans circulation,150,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1352.3412436185674,2025-03-10 09:42:44
+Sans circulation,151,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1425.2987505588367,2025-03-10 09:43:36
+Sans circulation,152,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,509.32935494261625,2025-03-10 09:44:12
+Sans circulation,153,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1675.9084956498643,2025-03-10 09:45:02
+Sans circulation,154,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,462.6522011803471,2025-03-10 09:45:38
+Sans circulation,155,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1074.5188616218115,2025-03-10 09:46:18
+Sans circulation,156,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,530.4319917093097,2025-03-10 09:46:56
+Sans circulation,157,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,478.0625487212173,2025-03-10 09:47:32
+Sans circulation,158,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,411.63260441461057,2025-03-10 09:48:06
+Sans circulation,159,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,349.47056313125586,2025-03-10 09:48:42
+Sans circulation,160,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1862.6509263349901,2025-03-10 09:49:34
+Sans circulation,161,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,294.2392404132827,2025-03-10 09:50:08
+Sans circulation,162,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,654.6459018078755,2025-03-10 09:50:48
+Sans circulation,163,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,894.7078488168238,2025-03-10 09:51:32
+Sans circulation,164,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,596.4886916750361,2025-03-10 09:52:08
+Sans circulation,165,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1456.8771976485643,2025-03-10 09:52:54
+Sans circulation,166,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1057.7413967377165,2025-03-10 09:53:40
+Sans circulation,167,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,416.49895475591467,2025-03-10 09:54:14
+Sans circulation,168,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,882.4654036372342,2025-03-10 09:54:58
+Sans circulation,169,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,944.1287360728048,2025-03-10 09:55:42
+Sans circulation,170,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1017.178766116041,2025-03-10 09:56:28
+Sans circulation,171,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,597.4897161543622,2025-03-10 09:57:06
+Sans circulation,172,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1766.856569342197,2025-03-10 09:57:56
+Sans circulation,173,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,505.90964069433835,2025-03-10 09:58:34
+Sans circulation,174,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,753.6805990244337,2025-03-10 09:59:12
+Sans circulation,175,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,595.8174718580797,2025-03-10 09:59:50
+Sans circulation,176,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,1039.2101911048053,2025-03-10 10:00:28
+Sans circulation,177,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1097.9822258760526,2025-03-10 10:01:14
+Sans circulation,178,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,882.4654036372342,2025-03-10 10:01:58
+Sans circulation,179,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1663.6442857486572,2025-03-10 10:02:48
+Sans circulation,180,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1222.810190305322,2025-03-10 10:03:30
+Sans circulation,181,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,368.78452688150804,2025-03-10 10:04:04
+Sans circulation,182,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1082.1177537941235,2025-03-10 10:04:50
+Sans circulation,183,ambulance0,Hôpital Morvan,0.03333333333333333,0.0,269.06189530959125,2025-03-10 10:05:22
+Sans circulation,184,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,728.5599992454839,2025-03-10 10:06:02
+Sans circulation,185,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,882.8415756670735,2025-03-10 10:06:44
+Sans circulation,186,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1844.1535027851064,2025-03-10 10:07:36
+Sans circulation,187,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1296.2397133545555,2025-03-10 10:08:28
+Sans circulation,188,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,260.7658671717162,2025-03-10 10:09:02
+Sans circulation,189,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.0,0.0,56.201008868883626,2025-03-10 10:09:32
+Sans circulation,190,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,237.9476777894949,2025-03-10 10:10:06
+Sans circulation,191,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,158.41731849363873,2025-03-10 10:10:38
+Sans circulation,192,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,399.2524528796364,2025-03-10 10:11:12
+Sans circulation,193,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,706.9459127102363,2025-03-10 10:11:52
+Sans circulation,194,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,578.9147829763142,2025-03-10 10:12:30
+Sans circulation,195,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,405.45121943061787,2025-03-10 10:13:04
+Sans circulation,196,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1296.3459944608871,2025-03-10 10:13:50
+Sans circulation,197,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,245.39807155631496,2025-03-10 10:14:24
+Sans circulation,198,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1688.020302492402,2025-03-10 10:15:14
+Sans circulation,199,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1077.1832630490676,2025-03-10 10:16:00
+Sans circulation,200,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,528.9570992348634,2025-03-10 10:16:36
+Sans circulation,201,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,303.28221690349045,2025-03-10 10:17:10
+Sans circulation,202,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1049.3164818169528,2025-03-10 10:17:58
+Sans circulation,203,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,987.1213714619528,2025-03-10 10:18:42
+Sans circulation,204,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,397.5001934552191,2025-03-10 10:19:18
+Sans circulation,205,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,524.3628970079286,2025-03-10 10:19:54
+Sans circulation,206,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,995.0373509490627,2025-03-10 10:20:38
+Sans circulation,207,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,380.33010992752577,2025-03-10 10:21:12
+Sans circulation,208,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1658.2458294820021,2025-03-10 10:22:00
+Sans circulation,209,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1575.2177563656833,2025-03-10 10:22:56
+Sans circulation,210,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,715.0946530418535,2025-03-10 10:23:38
+Sans circulation,211,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1653.5650858262325,2025-03-10 10:24:28
+Sans circulation,212,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,237.49876896892195,2025-03-10 10:25:02
+Sans circulation,213,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1766.856569342197,2025-03-10 10:25:52
+Sans circulation,214,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1844.9886352872352,2025-03-10 10:26:44
+Circulation normale,1,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.0,0.0,232.2605163720576,2025-03-10 08:00:02
+Circulation normale,2,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,969.6527214240249,2025-03-10 08:00:44
+Circulation normale,3,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,345.36790134899127,2025-03-10 08:01:20
+Circulation normale,4,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,792.2927690613529,2025-03-10 08:02:02
+Circulation normale,5,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,576.5465743853906,2025-03-10 08:02:40
+Circulation normale,6,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,209.4061440000609,2025-03-10 08:03:12
+Circulation normale,7,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,854.3662969431883,2025-03-10 08:03:58
+Circulation normale,8,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,380.30466352176694,2025-03-10 08:04:34
+Circulation normale,9,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1399.7481554889118,2025-03-10 08:05:28
+Circulation normale,10,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1255.8424697652597,2025-03-10 08:06:12
+Circulation normale,11,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,359.7651951546204,2025-03-10 08:06:48
+Circulation normale,12,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,701.6170720375021,2025-03-10 08:07:28
+Circulation normale,13,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,872.5636891525561,2025-03-10 08:08:10
+Circulation normale,14,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.0,0.0,94.7373272104058,2025-03-10 08:08:40
+Circulation normale,15,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,323.77434174275044,2025-03-10 08:09:14
+Circulation normale,16,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,900.8058354968053,2025-03-10 08:09:56
+Circulation normale,17,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1330.4808789312096,2025-03-10 08:10:40
+Circulation normale,18,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1546.8052473629848,2025-03-10 08:11:26
+Circulation normale,19,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1082.6716743789975,2025-03-10 08:12:06
+Circulation normale,20,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1188.1467511473822,2025-03-10 08:12:48
+Circulation normale,21,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1396.805843373404,2025-03-10 08:13:42
+Circulation normale,22,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,338.7833329674525,2025-03-10 08:14:16
+Circulation normale,23,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1131.839979648073,2025-03-10 08:14:56
+Circulation normale,24,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,938.4758332716185,2025-03-10 08:15:40
+Circulation normale,25,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1224.4214985556487,2025-03-10 08:16:22
+Circulation normale,26,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,340.5505363945765,2025-03-10 08:16:56
+Circulation normale,27,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,624.327206744821,2025-03-10 08:17:34
+Circulation normale,28,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,228.84428945681526,2025-03-10 08:18:06
+Circulation normale,29,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,1018.0199740729856,2025-03-10 08:18:44
+Circulation normale,30,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,730.6655073313569,2025-03-10 08:19:26
+Circulation normale,31,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,395.9505286819506,2025-03-10 08:20:02
+Circulation normale,32,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1160.6917894401477,2025-03-10 08:20:52
+Circulation normale,33,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,174.99288981736836,2025-03-10 08:21:24
+Circulation normale,34,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1323.5999928194733,2025-03-10 08:22:08
+Circulation normale,35,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,367.0854759661736,2025-03-10 08:22:44
+Circulation normale,36,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,574.3077491867288,2025-03-10 08:23:22
+Circulation normale,37,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,684.5531910108203,2025-03-10 08:24:04
+Circulation normale,38,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,849.4941237947976,2025-03-10 08:24:48
+Circulation normale,39,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,340.0767894633146,2025-03-10 08:25:22
+Circulation normale,40,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,885.9898358128005,2025-03-10 08:26:06
+Circulation normale,41,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1064.719201382368,2025-03-10 08:26:52
+Circulation normale,42,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,321.3410286832738,2025-03-10 08:27:28
+Circulation normale,43,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1130.4346945121686,2025-03-10 08:28:08
+Circulation normale,44,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1666.3257052897156,2025-03-10 08:28:58
+Circulation normale,45,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,345.32171259626114,2025-03-10 08:29:32
+Circulation normale,46,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1163.8831186914533,2025-03-10 08:30:20
+Circulation normale,47,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,456.453618425996,2025-03-10 08:30:56
+Circulation normale,48,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,345.0143699207748,2025-03-10 08:31:30
+Circulation normale,49,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1189.721590213789,2025-03-10 08:32:10
+Heure de pointe,1,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,595.7583424350073,2025-03-10 08:00:12
+Heure de pointe,2,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,262.3514151122719,2025-03-10 08:00:46
+Heure de pointe,3,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,367.0854759661736,2025-03-10 08:01:22
+Heure de pointe,4,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1424.1189677756329,2025-03-10 08:02:08
+Heure de pointe,5,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,228.931979285949,2025-03-10 08:02:42
+Heure de pointe,6,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,566.7052231274836,2025-03-10 08:03:20
+Heure de pointe,7,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1209.9996846095555,2025-03-10 08:04:02
+Heure de pointe,8,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,594.3869866566832,2025-03-10 08:04:40
+Heure de pointe,9,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1608.0648282637546,2025-03-10 08:05:28
+Heure de pointe,10,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,234.9009309934857,2025-03-10 08:06:02
+Heure de pointe,11,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,447.1304292649688,2025-03-10 08:06:38
+Heure de pointe,12,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,202.4879816508801,2025-03-10 08:07:10
+Heure de pointe,13,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,367.04564795173917,2025-03-10 08:07:46
+Heure de pointe,14,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,582.0632771218917,2025-03-10 08:08:24
+Heure de pointe,15,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,480.9910542527966,2025-03-10 08:09:02
+Heure de pointe,16,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1798.5939360637371,2025-03-10 08:09:54
+Heure de pointe,17,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1687.2946564106721,2025-03-10 08:10:44
+Heure de pointe,18,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,488.3203219043931,2025-03-10 08:11:20
+Heure de pointe,19,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,671.9740257975801,2025-03-10 08:12:04
+Heure de pointe,20,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,715.2600821820984,2025-03-10 08:12:44
+Heure de pointe,21,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,607.6501280850609,2025-03-10 08:13:22
+Heure de pointe,22,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,505.9237410096961,2025-03-10 08:14:00
+Heure de pointe,23,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,992.9327711381021,2025-03-10 08:14:44
+Heure de pointe,24,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1420.1166193392894,2025-03-10 08:15:30
+Heure de pointe,25,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,364.9946808858506,2025-03-10 08:16:06
+Heure de pointe,26,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,624.293040511375,2025-03-10 08:16:44
+Heure de pointe,27,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,850.8188917123116,2025-03-10 08:17:26
+Heure de pointe,28,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,812.4561144267732,2025-03-10 08:18:08
+Heure de pointe,29,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,234.52796644771865,2025-03-10 08:18:42
+Heure de pointe,30,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,474.0445212642898,2025-03-10 08:19:18
+Heure de pointe,31,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1367.1542000362517,2025-03-10 08:20:02
+Heure de pointe,32,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,569.3472727155043,2025-03-10 08:20:40
+Heure de pointe,33,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.0,0.0,99.85832866972709,2025-03-10 08:21:10
+Heure de pointe,34,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,765.9503401782921,2025-03-10 08:21:50
+Heure de pointe,35,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,402.81653561944603,2025-03-10 08:22:24
+Bouchons,1,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,729.2073720133292,2025-03-10 08:00:18
+Bouchons,2,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,233.28759445141884,2025-03-10 08:00:52
+Bouchons,3,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,233.23618109807808,2025-03-10 08:01:26
+Bouchons,4,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1925.22646630455,2025-03-10 08:02:22
+Bouchons,5,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,170.3374623560077,2025-03-10 08:02:54
+Bouchons,6,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1311.5016531152671,2025-03-10 08:03:40
+Bouchons,7,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,935.9983408967112,2025-03-10 08:04:26
+Bouchons,8,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,455.3111695937134,2025-03-10 08:05:00
+Bouchons,9,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1077.3380470192217,2025-03-10 08:05:44
+Bouchons,10,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1278.2106176821342,2025-03-10 08:06:28
+Bouchons,11,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,450.05530754435506,2025-03-10 08:07:06
+Bouchons,12,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,759.6158636418129,2025-03-10 08:07:46
+Bouchons,13,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,907.4918213343727,2025-03-10 08:08:30
+Bouchons,14,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1469.7531292007075,2025-03-10 08:09:22
+Bouchons,15,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1004.285104746897,2025-03-10 08:10:10
+Bouchons,16,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1040.0039639298482,2025-03-10 08:11:06
+Bouchons,17,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,261.1518938077789,2025-03-10 08:11:40
+Bouchons,18,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,350.9461872310617,2025-03-10 08:12:14
+Bouchons,19,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.5666666666666667,0.0,1278.2439766137347,2025-03-10 08:13:18
+Bouchons,20,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.5,0.0,1906.0846226417186,2025-03-10 08:14:18
+Bouchons,21,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1674.0927724781804,2025-03-10 08:15:14
+Bouchons,22,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.0,0.0,97.2200190809171,2025-03-10 08:15:44
+Bouchons,23,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,220.17387854412323,2025-03-10 08:16:18
+Bouchons,24,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4666666666666667,0.0,1587.1132968416453,2025-03-10 08:17:16
+Bouchons,25,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,900.8121669090137,2025-03-10 08:17:58
+Bouchons,26,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,687.0683025152222,2025-03-10 08:18:44
+Bouchons,27,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1674.4527135058977,2025-03-10 08:19:40
+Bouchons,28,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,484.9856612700678,2025-03-10 08:20:16
+Bouchons,29,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,846.9690709599317,2025-03-10 08:21:02
+Bouchons,30,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,958.9906206651575,2025-03-10 08:21:48
+Bouchons,31,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,463.5449020467376,2025-03-10 08:22:26
+Bouchons,32,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,895.8696106873351,2025-03-10 08:23:14
+Bouchons,33,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1046.4652617057272,2025-03-10 08:23:54
+Bouchons,34,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1101.0938775248765,2025-03-10 08:24:44
+Bouchons,35,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,940.8390422371865,2025-03-10 08:25:24
+Bouchons,36,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1658.1991619356031,2025-03-10 08:26:20
+Travaux,1,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,827.6356077391698,2025-03-10 08:00:10
+Travaux,2,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,821.2665226296315,2025-03-10 08:00:48
+Travaux,3,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1612.0550564590794,2025-03-10 08:01:38
+Travaux,4,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1416.4761652601737,2025-03-10 08:02:26
+Travaux,5,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1338.7861975400367,2025-03-10 08:03:12
+Travaux,6,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1209.1430754552969,2025-03-10 08:03:56
+Travaux,7,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,527.6831367251752,2025-03-10 08:04:30
+Travaux,8,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,388.3303056922348,2025-03-10 08:05:04
+Travaux,9,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,925.6383865670045,2025-03-10 08:05:44
+Travaux,10,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,321.5498078475615,2025-03-10 08:06:16
+Travaux,11,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1784.3837221523906,2025-03-10 08:07:06
+Travaux,12,ambulance0,Hôpital Morvan,0.06666666666666667,0.0,447.64110895283267,2025-03-10 08:07:40
+Travaux,13,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1070.605460645376,2025-03-10 08:08:22
+Travaux,14,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1323.8765559317583,2025-03-10 08:09:08
+Travaux,15,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1275.5742140429825,2025-03-10 08:09:54
+Travaux,16,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1054.7303392941956,2025-03-10 08:10:36
+Travaux,17,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,660.2404248003878,2025-03-10 08:11:10
+Travaux,18,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1795.5505916632876,2025-03-10 08:12:04
+Travaux,19,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.0,0.0,84.58996090549064,2025-03-10 08:12:34
+Travaux,20,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1388.8826354704827,2025-03-10 08:13:20
+Travaux,21,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,248.27381743320728,2025-03-10 08:13:52
+Travaux,22,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1817.375072666546,2025-03-10 08:14:44
+Travaux,23,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,908.6946263014612,2025-03-10 08:15:24
+Travaux,24,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1306.1292525357255,2025-03-10 08:16:08
+Travaux,25,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,535.3936168936863,2025-03-10 08:16:42
+Travaux,26,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.0,0.0,40.87428780591401,2025-03-10 08:17:12
+Travaux,27,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1375.2370032191704,2025-03-10 08:17:56
+Travaux,28,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,378.0706332786293,2025-03-10 08:18:30
+Travaux,29,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,740.3180229032179,2025-03-10 08:19:06
+Travaux,30,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1509.6719592236566,2025-03-10 08:19:54
+Travaux,31,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1524.134795603642,2025-03-10 08:20:40
+Travaux,32,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1575.221961680559,2025-03-10 08:21:30
+Travaux,33,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,840.7267759816366,2025-03-10 08:22:06
+Travaux,34,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,757.334713935713,2025-03-10 08:22:44
+Travaux,35,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,896.679986953988,2025-03-10 08:23:22
+Travaux,36,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,576.21561210596,2025-03-10 08:23:56
+Travaux,37,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1033.1332120946927,2025-03-10 08:24:36
+Circulation normale,1,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,1222.204503467419,2025-03-10 08:00:14
+Circulation normale,2,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1343.2857047902878,2025-03-10 08:01:06
+Circulation normale,3,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,425.51879556818693,2025-03-10 08:01:40
+Circulation normale,4,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,166.67426732013297,2025-03-10 08:02:12
+Circulation normale,5,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1097.898595937205,2025-03-10 08:02:58
+Circulation normale,6,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1082.0523671851251,2025-03-10 08:03:44
+Circulation normale,7,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,208.57916243879444,2025-03-10 08:04:16
+Circulation normale,8,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1698.4088901331359,2025-03-10 08:05:04
+Circulation normale,9,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,414.8472252167519,2025-03-10 08:05:38
+Circulation normale,10,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1154.5300119537717,2025-03-10 08:06:26
+Circulation normale,11,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,656.1844733673216,2025-03-10 08:07:06
+Circulation normale,12,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,603.2045502173976,2025-03-10 08:07:44
+Circulation normale,13,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,965.7622890153896,2025-03-10 08:08:22
+Circulation normale,14,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1219.1609489498478,2025-03-10 08:09:04
+Circulation normale,15,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,643.467519113603,2025-03-10 08:09:42
+Circulation normale,16,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,560.7323517659769,2025-03-10 08:10:20
+Circulation normale,17,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,1007.8999830403318,2025-03-10 08:10:58
+Circulation normale,18,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,627.3050392725366,2025-03-10 08:11:40
+Circulation normale,19,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1641.646876186672,2025-03-10 08:12:28
+Circulation normale,20,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1585.6774724531854,2025-03-10 08:13:16
+Circulation normale,21,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,882.4654036372342,2025-03-10 08:14:00
+Circulation normale,22,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1087.4842837781034,2025-03-10 08:14:48
+Circulation normale,23,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,191.39158102147087,2025-03-10 08:15:20
+Circulation normale,24,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,443.1218957401954,2025-03-10 08:15:54
+Circulation normale,25,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,334.74037482440065,2025-03-10 08:16:28
+Circulation normale,26,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,396.60437323200836,2025-03-10 08:17:04
+Circulation normale,27,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1342.4251930708838,2025-03-10 08:17:44
+Circulation normale,28,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,877.5873806259377,2025-03-10 08:18:28
+Circulation normale,29,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,487.635276278693,2025-03-10 08:19:06
+Circulation normale,30,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1342.425243249911,2025-03-10 08:19:46
+Circulation normale,31,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,611.8125739034004,2025-03-10 08:20:24
+Circulation normale,32,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1785.2662761526838,2025-03-10 08:21:14
+Circulation normale,33,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,882.0008438923562,2025-03-10 08:21:58
+Circulation normale,34,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,380.1476825500458,2025-03-10 08:22:32
+Circulation normale,35,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1563.8727031899873,2025-03-10 08:23:20
+Circulation normale,36,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1654.2278354437042,2025-03-10 08:24:08
+Circulation normale,37,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1179.4332230790055,2025-03-10 08:24:50
+Circulation normale,38,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,473.75497867026434,2025-03-10 08:25:26
+Circulation normale,39,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1082.1149122078732,2025-03-10 08:26:12
+Circulation normale,40,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,799.0920442726773,2025-03-10 08:26:54
+Circulation normale,41,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,338.76598999257214,2025-03-10 08:27:28
+Circulation normale,42,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,1016.6089149484136,2025-03-10 08:28:06
+Circulation normale,43,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1840.314145823363,2025-03-10 08:28:58
+Circulation normale,44,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1840.4375798003748,2025-03-10 08:29:50
+Circulation normale,45,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,478.5923570789638,2025-03-10 08:30:28
+Circulation normale,46,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,886.0990736298746,2025-03-10 08:31:12
+Circulation normale,47,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,907.0845671839008,2025-03-10 08:31:58
+Circulation normale,48,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1789.5424233707731,2025-03-10 08:32:48
+Circulation normale,49,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,323.77434174275044,2025-03-10 08:33:22
+Circulation normale,50,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,607.9085075139749,2025-03-10 08:34:00
+Circulation normale,51,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1064.881985838743,2025-03-10 08:34:46
+Circulation normale,52,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,523.8222825138616,2025-03-10 08:35:24
+Circulation normale,53,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1136.9626944360878,2025-03-10 08:36:04
+Circulation normale,54,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,245.39807155631496,2025-03-10 08:36:38
+Circulation normale,55,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,528.8649955171093,2025-03-10 08:37:16
+Circulation normale,56,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1564.61489250024,2025-03-10 08:38:12
+Circulation normale,57,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,573.8067955465553,2025-03-10 08:38:50
+Circulation normale,58,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1506.072787167997,2025-03-10 08:39:36
+Circulation normale,59,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1081.4299317497344,2025-03-10 08:40:22
+Circulation normale,60,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1226.6741067880116,2025-03-10 08:41:04
+Circulation normale,61,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1666.6602226307757,2025-03-10 08:41:54
+Circulation normale,62,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,691.7945209510519,2025-03-10 08:42:34
+Circulation normale,63,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,260.765873093879,2025-03-10 08:43:08
+Circulation normale,64,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1840.3042723772721,2025-03-10 08:44:00
+Circulation normale,65,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,1017.7957567276582,2025-03-10 08:44:38
+Circulation normale,66,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,485.2970360358635,2025-03-10 08:45:16
+Circulation normale,67,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,196.69396963489163,2025-03-10 08:45:48
+Circulation normale,68,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1254.289688402742,2025-03-10 08:46:30
+Circulation normale,69,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,873.3281028719576,2025-03-10 08:47:12
+Circulation normale,70,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,417.8542585386929,2025-03-10 08:47:48
+Circulation normale,71,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,329.0794413427977,2025-03-10 08:48:22
+Circulation normale,72,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1595.6361748961929,2025-03-10 08:49:10
+Circulation normale,73,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1320.956322579001,2025-03-10 08:49:54
+Circulation normale,74,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1423.2513502902623,2025-03-10 08:50:40
+Circulation normale,75,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,262.3514151122719,2025-03-10 08:51:14
+Circulation normale,76,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1216.39905874068,2025-03-10 08:51:56
+Circulation normale,77,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1384.572314622482,2025-03-10 08:52:50
+Circulation normale,78,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1666.3720552674208,2025-03-10 08:53:40
+Circulation normale,79,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,587.0298711663407,2025-03-10 08:54:18
+Circulation normale,80,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,854.9602345322467,2025-03-10 08:55:02
+Circulation normale,81,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,630.8453892387479,2025-03-10 08:55:40
+Circulation normale,82,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1544.224990470558,2025-03-10 08:56:26
+Circulation normale,83,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1507.8573993453406,2025-03-10 08:57:20
+Circulation normale,84,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,805.8571661582088,2025-03-10 08:58:02
+Circulation normale,85,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,528.9244157350112,2025-03-10 08:58:38
+Circulation normale,86,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,634.9670636220792,2025-03-10 08:59:18
+Circulation normale,87,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,729.3292056640005,2025-03-10 09:00:00
+Circulation normale,88,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,630.8453298147705,2025-03-10 09:00:38
+Circulation normale,89,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.0,0.0,97.2200190809171,2025-03-10 09:01:08
+Circulation normale,1,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,322.836387838459,2025-03-10 08:00:08
+Circulation normale,2,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,951.1120414960404,2025-03-10 08:00:52
+Circulation normale,3,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1198.872168797055,2025-03-10 08:01:42
+Circulation normale,4,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1077.812872374002,2025-03-10 08:02:24
+Circulation normale,5,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,479.34161483498247,2025-03-10 08:03:00
+Circulation normale,6,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1436.1859701453172,2025-03-10 08:03:54
+Circulation normale,7,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,258.2975771589492,2025-03-10 08:04:30
+Circulation normale,8,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,882.335148670039,2025-03-10 08:05:14
+Circulation normale,9,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1072.5092774609514,2025-03-10 08:06:00
+Circulation normale,10,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,856.4983161074867,2025-03-10 08:06:42
+Circulation normale,11,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,671.8619402626683,2025-03-10 08:07:24
+Circulation normale,12,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,772.4070315395494,2025-03-10 08:08:08
+Circulation normale,13,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1174.2807784420595,2025-03-10 08:08:50
+Circulation normale,14,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,254.8929158449348,2025-03-10 08:09:24
+Circulation normale,15,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,864.6393972561475,2025-03-10 08:10:08
+Circulation normale,16,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1381.6629640302738,2025-03-10 08:11:02
+Circulation normale,17,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,761.7888266638399,2025-03-10 08:11:44
+Circulation normale,18,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,509.32935494261625,2025-03-10 08:12:20
+Circulation normale,19,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,170.3374623560077,2025-03-10 08:12:52
+Circulation normale,20,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,903.6546947345422,2025-03-10 08:13:38
+Circulation normale,21,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,260.765873093879,2025-03-10 08:14:12
+Circulation normale,22,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,356.0545622518786,2025-03-10 08:14:46
+Circulation normale,23,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,772.4065385361848,2025-03-10 08:15:30
+Circulation normale,24,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,599.9417235986533,2025-03-10 08:16:08
+Circulation normale,25,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1061.6162638676033,2025-03-10 08:16:48
+Circulation normale,26,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1140.9928973426838,2025-03-10 08:17:28
+Circulation normale,27,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,925.0500237492353,2025-03-10 08:18:12
+Circulation normale,28,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,439.4051598890892,2025-03-10 08:18:48
+Circulation normale,29,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1292.1332770123904,2025-03-10 08:19:38
+Circulation normale,30,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1335.8957806303656,2025-03-10 08:20:22
+Circulation normale,31,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,763.3006606714937,2025-03-10 08:21:04
+Circulation normale,32,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,735.5871374864494,2025-03-10 08:21:44
+Circulation normale,33,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,787.3266914038295,2025-03-10 08:22:26
+Circulation normale,34,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,883.6037025291087,2025-03-10 08:23:08
+Circulation normale,35,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,306.3282295588622,2025-03-10 08:23:42
+Circulation normale,36,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,399.8351051020772,2025-03-10 08:24:16
+Circulation normale,37,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,722.2319281488031,2025-03-10 08:24:58
+Circulation normale,38,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,528.8649102838224,2025-03-10 08:25:36
+Circulation normale,39,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1745.9459012225552,2025-03-10 08:26:26
+Circulation normale,40,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,575.697268654159,2025-03-10 08:27:06
+Circulation normale,41,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,580.3066959427069,2025-03-10 08:27:44
+Circulation normale,42,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1624.1488182998417,2025-03-10 08:28:32
+Circulation normale,43,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,416.49895475591467,2025-03-10 08:29:06
+Circulation normale,44,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,479.34517399204304,2025-03-10 08:29:42
+Circulation normale,45,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,425.56548611758706,2025-03-10 08:30:18
+Circulation normale,46,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1762.5298968244106,2025-03-10 08:31:08
+Circulation normale,47,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,950.9106753260093,2025-03-10 08:31:52
+Circulation normale,48,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1507.562469365324,2025-03-10 08:32:46
+Circulation normale,49,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,207.74421446637592,2025-03-10 08:33:18
+Circulation normale,50,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,590.4390544684371,2025-03-10 08:33:56
+Circulation normale,51,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,468.51961228710235,2025-03-10 08:34:34
+Circulation normale,52,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1564.408030055985,2025-03-10 08:35:22
+Circulation normale,53,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1782.7345592715537,2025-03-10 08:36:12
+Circulation normale,54,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1218.1782653984508,2025-03-10 08:36:54
+Circulation normale,55,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,214.8692796905374,2025-03-10 08:37:26
+Circulation normale,56,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,922.1427972450372,2025-03-10 08:38:10
+Circulation normale,57,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,663.2455888212752,2025-03-10 08:38:52
+Circulation normale,58,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1061.614984467451,2025-03-10 08:39:32
+Circulation normale,59,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,191.39158102147087,2025-03-10 08:40:04
+Circulation normale,60,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,182.38955715184017,2025-03-10 08:40:36
+Circulation normale,61,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,590.5706802147281,2025-03-10 08:41:14
+Circulation normale,62,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,856.5083901516908,2025-03-10 08:41:56
+Circulation normale,63,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,403.61293539587314,2025-03-10 08:42:30
+Circulation normale,64,ambulance0,Hôpital Morvan,0.06666666666666667,0.0,395.7793992300081,2025-03-10 08:43:04
+Circulation normale,65,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,469.83537308717246,2025-03-10 08:43:40
+Circulation normale,66,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,486.7178818036353,2025-03-10 08:44:18
+Circulation normale,67,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1296.2266979509386,2025-03-10 08:45:10
+Circulation normale,68,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,490.38171586535384,2025-03-10 08:45:48
+Circulation normale,69,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,354.17870541927635,2025-03-10 08:46:22
+Circulation normale,70,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,703.3966324376768,2025-03-10 08:47:02
+Circulation normale,71,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,239.71169344689946,2025-03-10 08:47:36
+Circulation normale,72,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,552.7563371646203,2025-03-10 08:48:16
+Circulation normale,73,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1574.3707895633138,2025-03-10 08:49:12
+Circulation normale,74,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1022.4061900916547,2025-03-10 08:49:58
+Circulation normale,75,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1091.9811012981213,2025-03-10 08:50:44
+Circulation normale,76,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1296.5902216209618,2025-03-10 08:51:36
+Circulation normale,77,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1042.2798050551955,2025-03-10 08:52:22
+Circulation normale,78,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,349.82373389810823,2025-03-10 08:52:58
+Circulation normale,79,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1255.8780426693284,2025-03-10 08:53:42
+Circulation normale,80,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1046.3772407243837,2025-03-10 08:54:28
+Circulation normale,81,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1068.5009849045612,2025-03-10 08:55:10
+Circulation normale,82,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,260.20466274201254,2025-03-10 08:55:44
+Circulation normale,83,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,703.1110253122334,2025-03-10 08:56:24
+Circulation normale,84,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,431.7683117141054,2025-03-10 08:57:00
+Circulation normale,85,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,220.2086950232927,2025-03-10 08:57:32
+Circulation normale,86,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,882.621990065841,2025-03-10 08:58:16
+Circulation normale,87,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1660.7194143195693,2025-03-10 08:59:04
+Circulation normale,88,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.43333333333333335,0.0,1574.3653474179614,2025-03-10 09:00:00
+Circulation normale,89,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,599.0941593240753,2025-03-10 09:00:40
+Circulation normale,90,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,174.99288981736836,2025-03-10 09:01:12
+Circulation normale,91,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,494.5964310807925,2025-03-10 09:01:50
+Circulation normale,92,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1312.8718264806216,2025-03-10 09:02:42
+Circulation normale,93,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1067.3232815653014,2025-03-10 09:03:22
+Circulation normale,94,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,148.2658460903467,2025-03-10 09:03:54
+Circulation normale,95,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,838.7634010272611,2025-03-10 09:04:36
+Circulation normale,96,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,569.3521333012587,2025-03-10 09:05:14
+Circulation normale,97,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,883.0426768180478,2025-03-10 09:05:52
+Circulation normale,98,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1123.5355726878547,2025-03-10 09:06:38
+Circulation normale,99,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1652.7782106437119,2025-03-10 09:07:26
+Circulation normale,100,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3333333333333333,0.0,1177.9546136173078,2025-03-10 09:08:16
+Circulation normale,101,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.06666666666666667,0.0,403.61293539587314,2025-03-10 09:08:50
+Circulation normale,102,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1161.3719713270489,2025-03-10 09:09:32
+Circulation normale,103,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1084.395135905788,2025-03-10 09:10:20
+Circulation normale,104,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,559.7221467619768,2025-03-10 09:10:58
+Circulation normale,105,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,768.0793403589001,2025-03-10 09:11:40
+Circulation normale,106,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,566.7052231274836,2025-03-10 09:12:18
+Circulation normale,107,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.0,0.0,99.85832866972709,2025-03-10 09:12:48
+Circulation normale,108,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,898.4724398238727,2025-03-10 09:13:26
+Circulation normale,109,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1339.012001414275,2025-03-10 09:14:10
+Circulation normale,110,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,599.9254588237675,2025-03-10 09:14:50
+Circulation normale,111,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1367.1746165567265,2025-03-10 09:15:34
+Circulation normale,112,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,673.3358602086735,2025-03-10 09:16:14
+Circulation normale,113,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,1034.992626689947,2025-03-10 09:16:52
+Circulation normale,114,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,691.6837256406744,2025-03-10 09:17:34
+Circulation normale,115,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1302.4018608898718,2025-03-10 09:18:26
+Circulation normale,116,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,1014.997538381819,2025-03-10 09:19:04
+Circulation normale,117,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,727.2215041429886,2025-03-10 09:19:42
+Circulation normale,118,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,596.4886916750361,2025-03-10 09:20:18
+Circulation normale,119,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,703.4469590173909,2025-03-10 09:20:58
+Circulation normale,120,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.03333333333333333,0.0,166.52314467632317,2025-03-10 09:21:30
+Circulation normale,121,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,681.6162982317594,2025-03-10 09:22:10
+Circulation normale,122,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1054.7543585293035,2025-03-10 09:22:50
+Circulation normale,123,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,1015.6527694627391,2025-03-10 09:23:36
+Circulation normale,124,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4,0.0,1370.2430252257716,2025-03-10 09:24:30
+Circulation normale,125,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.36666666666666664,0.0,1844.8356277411965,2025-03-10 09:25:22
+Circulation normale,126,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,767.4358745243679,2025-03-10 09:26:04
+Circulation normale,127,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,772.407487183386,2025-03-10 09:26:48
+Circulation normale,128,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.13333333333333333,0.0,916.3645421110905,2025-03-10 09:27:26
+Circulation normale,129,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.2,0.0,1195.3508725239046,2025-03-10 09:28:08
+Circulation normale,130,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1257.0759685582468,2025-03-10 09:28:52
+Circulation normale,131,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.26666666666666666,0.0,995.6779284465325,2025-03-10 09:29:38
+Circulation normale,132,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.1,0.0,437.2830552253863,2025-03-10 09:30:14
+Circulation normale,133,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.3,0.0,1145.614396558417,2025-03-10 09:31:02
+Circulation normale,134,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.16666666666666666,0.0,1135.4784806467885,2025-03-10 09:31:42
+Circulation normale,135,ambulance0,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.23333333333333334,0.0,1323.600986564864,2025-03-10 09:32:26
+Sans circulation,1,0.43333333333333335,3.692106157212733,-3.2587728238794,1773.0751661451636,itinéraire fixe
+Sans circulation,2,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,3,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,4,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,5,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,6,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,7,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,8,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,9,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,10,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,11,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,12,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,13,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,14,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,15,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,16,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,17,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,18,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,19,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,20,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,21,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,22,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,23,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,24,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,25,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,26,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,27,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,28,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Circulation normale,1,0.43333333333333335,3.692106157212733,-3.2587728238794,1740.3394969593905,itinéraire fixe
+Circulation normale,2,0.45,3.692106157212733,-3.2421061572127328,1775.8545974635147,itinéraire fixe
+Circulation normale,3,0.48333333333333334,3.692106157212733,-3.2087728238793995,1767.5115717925808,itinéraire fixe
+Circulation normale,4,0.4666666666666667,3.692106157212733,-3.225439490546066,1717.49039028218,itinéraire fixe
+Circulation normale,5,0.4666666666666667,3.692106157212733,-3.225439490546066,1757.9666993184428,itinéraire fixe
+Circulation normale,6,0.45,3.692106157212733,-3.2421061572127328,1764.9225812452835,itinéraire fixe
+Circulation normale,7,0.4666666666666667,3.692106157212733,-3.225439490546066,1753.3552085138185,itinéraire fixe
+Heure de pointe,1,0.4666666666666667,3.692106157212733,-3.225439490546066,1783.685753794214,itinéraire fixe
+Heure de pointe,2,0.5666666666666667,3.692106157212733,-3.125439490546066,1780.99106045717,itinéraire fixe
+Bouchons,1,0.5666666666666667,3.692106157212733,-3.125439490546066,1736.1325528612567,itinéraire fixe
+Bouchons,2,0.65,3.692106157212733,-3.042106157212733,1800.8309450264733,itinéraire fixe
+Bouchons,3,0.6333333333333333,3.692106157212733,-3.0587728238793996,1775.9275577446908,itinéraire fixe
+Bouchons,4,0.6333333333333333,3.692106157212733,-3.0587728238793996,1779.4991455219729,itinéraire fixe
+Bouchons,5,0.7,3.692106157212733,-2.992106157212733,1776.2950765895257,itinéraire fixe
+Bouchons,6,0.6833333333333333,3.692106157212733,-3.0087728238794,1752.8260802748507,itinéraire fixe
+Bouchons,7,0.6666666666666666,3.692106157212733,-3.0254394905460664,1785.15059582526,itinéraire fixe
+Bouchons,8,0.6666666666666666,3.692106157212733,-3.0254394905460664,1777.0610506786156,itinéraire fixe
+Bouchons,9,0.7,3.692106157212733,-2.992106157212733,1781.210497154526,itinéraire fixe
+Bouchons,10,0.6666666666666666,3.692106157212733,-3.0254394905460664,1787.0029078371008,itinéraire fixe
+Bouchons,11,0.65,3.692106157212733,-3.042106157212733,1774.4993860233456,itinéraire fixe
+Bouchons,12,0.6333333333333333,3.692106157212733,-3.0587728238793996,1781.0724231888069,itinéraire fixe
+Bouchons,13,0.7,3.692106157212733,-2.992106157212733,1747.1700520121888,itinéraire fixe
+Bouchons,14,0.7,3.692106157212733,-2.992106157212733,1776.3442396052128,itinéraire fixe
+Bouchons,15,0.6666666666666666,3.692106157212733,-3.0254394905460664,1788.877068567283,itinéraire fixe
+Bouchons,16,0.6833333333333333,3.692106157212733,-3.0087728238794,1775.5973616671838,itinéraire fixe
+Travaux,1,0.36666666666666664,3.692106157212733,-3.3254394905460662,2123.913639189424,itinéraire fixe
+Travaux,2,0.4,3.692106157212733,-3.292106157212733,2111.9219243285656,itinéraire fixe
+Travaux,3,0.4,3.692106157212733,-3.292106157212733,2112.23177646129,itinéraire fixe
+Travaux,4,0.38333333333333336,3.692106157212733,-3.3087728238793996,2133.104724836564,itinéraire fixe
+Travaux,5,0.4,3.692106157212733,-3.292106157212733,2112.538539814536,itinéraire fixe
+Travaux,6,0.4,3.692106157212733,-3.292106157212733,2112.4363948646264,itinéraire fixe
+Travaux,7,0.4,3.692106157212733,-3.292106157212733,2112.5034801002435,itinéraire fixe
+Travaux,8,0.4,3.692106157212733,-3.292106157212733,2112.436377639776,itinéraire fixe
+Travaux,9,0.4,3.692106157212733,-3.292106157212733,2112.118054828069,itinéraire fixe
+Travaux,10,0.4,3.692106157212733,-3.292106157212733,2112.389477694587,itinéraire fixe
+Travaux,11,0.4,3.692106157212733,-3.292106157212733,2132.3457090520524,itinéraire fixe
+Travaux,12,0.4,3.692106157212733,-3.292106157212733,2112.364579703707,itinéraire fixe
+Travaux,13,0.4,3.692106157212733,-3.292106157212733,2114.057992024989,itinéraire fixe
+Travaux,14,0.4,3.692106157212733,-3.292106157212733,2112.362836914104,itinéraire fixe
+Travaux,15,0.4,3.692106157212733,-3.292106157212733,2111.009314464518,itinéraire fixe
+Travaux,16,0.38333333333333336,3.692106157212733,-3.3087728238793996,2127.946829899437,itinéraire fixe
+Travaux,17,0.4,3.692106157212733,-3.292106157212733,2112.436377639776,itinéraire fixe
+Travaux,18,0.4,3.692106157212733,-3.292106157212733,2113.6978303775672,itinéraire fixe
+Travaux,19,0.4,3.692106157212733,-3.292106157212733,2112.882597472929,itinéraire fixe
+Travaux,20,0.4,3.692106157212733,-3.292106157212733,2111.971536987478,itinéraire fixe
+Travaux,21,0.4,3.692106157212733,-3.292106157212733,2112.813224854038,itinéraire fixe
+Travaux,22,0.38333333333333336,3.692106157212733,-3.3087728238793996,2128.7387257159326,itinéraire fixe
+Travaux,23,0.4,3.692106157212733,-3.292106157212733,2112.3347583088043,itinéraire fixe
+Travaux,24,0.38333333333333336,3.692106157212733,-3.3087728238793996,2129.463525635506,itinéraire fixe
+Travaux,25,0.4,3.692106157212733,-3.292106157212733,2112.4534128972364,itinéraire fixe
+Travaux,26,0.4,3.692106157212733,-3.292106157212733,2112.248837167834,itinéraire fixe
+Travaux,27,0.38333333333333336,3.692106157212733,-3.3087728238793996,2133.1103881760687,itinéraire fixe
+Travaux,28,0.4,3.692106157212733,-3.292106157212733,2113.786977512846,itinéraire fixe
+Travaux,29,0.4,3.692106157212733,-3.292106157212733,2112.351651457858,itinéraire fixe
+Travaux,30,0.4,3.692106157212733,-3.292106157212733,2112.153805462021,itinéraire fixe
+Travaux,31,0.4,3.692106157212733,-3.292106157212733,2112.245023284699,itinéraire fixe
+Travaux,32,0.4,3.692106157212733,-3.292106157212733,2112.3883073676884,itinéraire fixe
+Travaux,33,0.4,3.692106157212733,-3.292106157212733,2112.3499308407354,itinéraire fixe
+Travaux,34,0.4,3.692106157212733,-3.292106157212733,2112.3058280492655,itinéraire fixe
+Travaux,35,0.4,3.692106157212733,-3.292106157212733,2112.2010647063476,itinéraire fixe
+Travaux,36,0.4,3.692106157212733,-3.292106157212733,2112.181918272427,itinéraire fixe
+Travaux,37,0.4,3.692106157212733,-3.292106157212733,2112.24193264264,itinéraire fixe
+Travaux,38,0.4,3.692106157212733,-3.292106157212733,2112.2251870562027,itinéraire fixe
+Travaux,39,0.38333333333333336,3.692106157212733,-3.3087728238793996,2131.5065430279383,itinéraire fixe
+Travaux,40,0.38333333333333336,3.692106157212733,-3.3087728238793996,2131.8364629250436,itinéraire fixe
+Travaux,41,0.4,3.692106157212733,-3.292106157212733,2112.2699220584973,itinéraire fixe
+Travaux,42,0.4,3.692106157212733,-3.292106157212733,2112.44540639857,itinéraire fixe
+Travaux,43,0.38333333333333336,3.692106157212733,-3.3087728238793996,2127.0619746262573,itinéraire fixe
+Travaux,44,0.38333333333333336,3.692106157212733,-3.3087728238793996,2131.79797794189,itinéraire fixe
+Travaux,45,0.4,3.692106157212733,-3.292106157212733,2111.556072703064,itinéraire fixe
+Travaux,46,0.4,3.692106157212733,-3.292106157212733,2112.390124999282,itinéraire fixe
+Travaux,47,0.4,3.692106157212733,-3.292106157212733,2112.3837280179214,itinéraire fixe
+Travaux,48,0.4,3.692106157212733,-3.292106157212733,2113.818994295253,itinéraire fixe
+Travaux,49,0.38333333333333336,3.692106157212733,-3.3087728238793996,2127.2135657598023,itinéraire fixe
+Travaux,50,0.4,3.692106157212733,-3.292106157212733,2112.307470104219,itinéraire fixe
+Travaux,51,0.4,3.692106157212733,-3.292106157212733,2112.4250173384658,itinéraire fixe
+Travaux,52,0.4,3.692106157212733,-3.292106157212733,2112.3686617156577,itinéraire fixe
+Travaux,53,0.38333333333333336,3.692106157212733,-3.3087728238793996,2128.406553797276,itinéraire fixe
+Travaux,54,0.38333333333333336,3.692106157212733,-3.3087728238793996,2127.0406438693544,itinéraire fixe
+Travaux,55,0.4,3.692106157212733,-3.292106157212733,2112.502070440143,itinéraire fixe
+Travaux,56,0.4,3.692106157212733,-3.292106157212733,2112.405942047203,itinéraire fixe
+Travaux,57,0.4,3.692106157212733,-3.292106157212733,2113.718999596741,itinéraire fixe
+Travaux,58,0.4,3.692106157212733,-3.292106157212733,2113.166435311565,itinéraire fixe
+Travaux,59,0.4,3.692106157212733,-3.292106157212733,2112.405432950408,itinéraire fixe
+Travaux,60,0.4,3.692106157212733,-3.292106157212733,2112.4331010670303,itinéraire fixe
+Travaux,61,0.4,3.692106157212733,-3.292106157212733,2112.4571676409696,itinéraire fixe
+Travaux,62,0.4,3.692106157212733,-3.292106157212733,2112.340160995915,itinéraire fixe
+Travaux,63,0.38333333333333336,3.692106157212733,-3.3087728238793996,2126.7923553112914,itinéraire fixe
+Travaux,64,0.4,3.692106157212733,-3.292106157212733,2112.7268922805774,itinéraire fixe
+Travaux,65,0.4,3.692106157212733,-3.292106157212733,2112.3121473398614,itinéraire fixe
+Travaux,66,0.4,3.692106157212733,-3.292106157212733,2113.6367380889756,itinéraire fixe
+Travaux,67,0.4,3.692106157212733,-3.292106157212733,2112.198994331415,itinéraire fixe
+Travaux,68,0.4,3.692106157212733,-3.292106157212733,2113.364812894176,itinéraire fixe
+Travaux,69,0.4,3.692106157212733,-3.292106157212733,2112.2457833141434,itinéraire fixe
+Travaux,70,0.4,3.692106157212733,-3.292106157212733,2112.1358637197995,itinéraire fixe
+Travaux,71,0.4,3.692106157212733,-3.292106157212733,2113.8712227222168,itinéraire fixe
+Travaux,72,0.38333333333333336,3.692106157212733,-3.3087728238793996,2129.01321526647,itinéraire fixe
+Travaux,73,0.4,3.692106157212733,-3.292106157212733,2112.428290459679,itinéraire fixe
+Travaux,74,0.4,3.692106157212733,-3.292106157212733,2112.461514961097,itinéraire fixe
+Travaux,75,0.38333333333333336,3.692106157212733,-3.3087728238793996,2127.034090415346,itinéraire fixe
+Travaux,76,0.38333333333333336,3.692106157212733,-3.3087728238793996,2127.966293396046,itinéraire fixe
+Travaux,77,0.4,3.692106157212733,-3.292106157212733,2113.914131908324,itinéraire fixe
+Travaux,78,0.38333333333333336,3.692106157212733,-3.3087728238793996,2131.853011449218,itinéraire fixe
+Travaux,79,0.4,3.692106157212733,-3.292106157212733,2112.4571676409696,itinéraire fixe
+Travaux,80,0.4166666666666667,3.692106157212733,-3.2754394905460664,2115.633854998807,itinéraire fixe
+Travaux,81,0.4,3.692106157212733,-3.292106157212733,2114.224268280374,itinéraire fixe
+Travaux,82,0.4,3.692106157212733,-3.292106157212733,2111.5689047065252,itinéraire fixe
+Travaux,83,0.4,3.692106157212733,-3.292106157212733,2112.1913417820924,itinéraire fixe
+Travaux,84,0.4,3.692106157212733,-3.292106157212733,2112.4571676409696,itinéraire fixe
+Travaux,85,0.4,3.692106157212733,-3.292106157212733,2113.481939502628,itinéraire fixe
+Travaux,86,0.38333333333333336,3.692106157212733,-3.3087728238793996,2129.7656215767433,itinéraire fixe
+Travaux,87,0.4,3.692106157212733,-3.292106157212733,2112.2640653638337,itinéraire fixe
+Travaux,88,0.4,3.692106157212733,-3.292106157212733,2113.6278342575642,itinéraire fixe
+Travaux,89,0.38333333333333336,3.692106157212733,-3.3087728238793996,2128.968036811761,itinéraire fixe
+Travaux,90,0.4,3.692106157212733,-3.292106157212733,2112.240555127968,itinéraire fixe
+Travaux,91,0.4,3.692106157212733,-3.292106157212733,2112.405912123051,itinéraire fixe
+Travaux,92,0.4,3.692106157212733,-3.292106157212733,2112.417230201888,itinéraire fixe
+Travaux,93,0.38333333333333336,3.692106157212733,-3.3087728238793996,2128.572039220123,itinéraire fixe
+Travaux,94,0.4,3.692106157212733,-3.292106157212733,2112.3626855364196,itinéraire fixe
+Travaux,95,0.4,3.692106157212733,-3.292106157212733,2112.3009570520503,itinéraire fixe
+Travaux,96,0.4,3.692106157212733,-3.292106157212733,2112.351651457858,itinéraire fixe
+Travaux,97,0.38333333333333336,3.692106157212733,-3.3087728238793996,2128.965188760871,itinéraire fixe
+Travaux,98,0.38333333333333336,3.692106157212733,-3.3087728238793996,2128.020059985206,itinéraire fixe
+Travaux,99,0.4,3.692106157212733,-3.292106157212733,2112.393534098244,itinéraire fixe
+Travaux,100,0.4,3.692106157212733,-3.292106157212733,2112.4571676409696,itinéraire fixe
+Travaux,101,0.4,3.692106157212733,-3.292106157212733,2112.7120444777747,itinéraire fixe
+Travaux,102,0.4166666666666667,3.692106157212733,-3.2754394905460664,2115.5210053153096,itinéraire fixe
+Travaux,103,0.4,3.692106157212733,-3.292106157212733,2128.8279103146447,itinéraire fixe
+Travaux,104,0.4,3.692106157212733,-3.292106157212733,2112.351651457858,itinéraire fixe
+Travaux,105,0.4,3.692106157212733,-3.292106157212733,2133.508548512275,itinéraire fixe
+Travaux,106,0.4,3.692106157212733,-3.292106157212733,2113.895196392438,itinéraire fixe
+Travaux,107,0.4,3.692106157212733,-3.292106157212733,2112.00706563482,itinéraire fixe
+Travaux,108,0.4,3.692106157212733,-3.292106157212733,2113.381949262962,itinéraire fixe
+Travaux,109,0.4,3.692106157212733,-3.292106157212733,2112.3535841399553,itinéraire fixe
+Travaux,110,0.4,3.692106157212733,-3.292106157212733,2112.390124999282,itinéraire fixe
+Travaux,111,0.4,3.692106157212733,-3.292106157212733,2112.1992638777256,itinéraire fixe
+Travaux,112,0.4,3.692106157212733,-3.292106157212733,2113.3932738039766,itinéraire fixe
+Travaux,113,0.4,3.692106157212733,-3.292106157212733,2112.37845358303,itinéraire fixe
+Sans circulation,1,0.43333333333333335,3.692106157212733,-3.2587728238794,1773.0751661451636,itinéraire fixe
+Sans circulation,2,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,3,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,4,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,5,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,6,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,7,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,8,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,9,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,10,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,11,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,12,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,13,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,14,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,15,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,16,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,17,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,18,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,19,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,20,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,21,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,22,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,23,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,24,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,25,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,26,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,27,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,28,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,29,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,30,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,31,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Heure de pointe,1,0.4666666666666667,3.692106157212733,-3.225439490546066,1783.685753794214,itinéraire fixe
+Heure de pointe,2,0.5666666666666667,3.692106157212733,-3.125439490546066,1780.99106045717,itinéraire fixe
+Heure de pointe,3,0.6,3.692106157212733,-3.092106157212733,1786.247513115693,itinéraire fixe
+Travaux,1,0.36666666666666664,3.692106157212733,-3.3254394905460662,2123.913639189424,itinéraire fixe
+Travaux,2,0.4,3.692106157212733,-3.292106157212733,2111.9219243285656,itinéraire fixe
+Travaux,3,0.4,3.692106157212733,-3.292106157212733,2112.23177646129,itinéraire fixe
+Travaux,4,0.38333333333333336,3.692106157212733,-3.3087728238793996,2133.104724836564,itinéraire fixe
+Travaux,5,0.4,3.692106157212733,-3.292106157212733,2112.538539814536,itinéraire fixe
+Circulation normale,1,0.43333333333333335,3.692106157212733,-3.2587728238794,1740.3394969593905,itinéraire fixe
+Circulation normale,2,0.45,3.692106157212733,-3.2421061572127328,1775.8545974635147,itinéraire fixe
+Circulation normale,3,0.48333333333333334,3.692106157212733,-3.2087728238793995,1767.5115717925808,itinéraire fixe
+Circulation normale,4,0.4666666666666667,3.692106157212733,-3.225439490546066,1717.49039028218,itinéraire fixe
+Circulation normale,5,0.4666666666666667,3.692106157212733,-3.225439490546066,1757.9666993184428,itinéraire fixe
+Circulation normale,6,0.45,3.692106157212733,-3.2421061572127328,1764.9225812452835,itinéraire fixe
+Circulation normale,7,0.4666666666666667,3.692106157212733,-3.225439490546066,1753.3552085138185,itinéraire fixe
+Circulation normale,8,0.45,3.692106157212733,-3.2421061572127328,1775.5167310632362,itinéraire fixe
+Circulation normale,9,0.45,3.692106157212733,-3.2421061572127328,1779.1715608276031,itinéraire fixe
+Travaux,1,0.36666666666666664,3.692106157212733,-3.3254394905460662,2123.913639189424,itinéraire fixe
+Travaux,2,0.4,3.692106157212733,-3.292106157212733,2111.9219243285656,itinéraire fixe
+Travaux,3,0.4,3.692106157212733,-3.292106157212733,2112.23177646129,itinéraire fixe
+Travaux,4,0.38333333333333336,3.692106157212733,-3.3087728238793996,2133.104724836564,itinéraire fixe
+Travaux,5,0.4,3.692106157212733,-3.292106157212733,2112.538539814536,itinéraire fixe
+Travaux,6,0.4,3.692106157212733,-3.292106157212733,2112.4363948646264,itinéraire fixe
+Travaux,7,0.4,3.692106157212733,-3.292106157212733,2112.5034801002435,itinéraire fixe
+Travaux,8,0.4,3.692106157212733,-3.292106157212733,2112.436377639776,itinéraire fixe
+Travaux,9,0.4,3.692106157212733,-3.292106157212733,2112.118054828069,itinéraire fixe
+Travaux,10,0.4,3.692106157212733,-3.292106157212733,2112.389477694587,itinéraire fixe
+Travaux,11,0.4,3.692106157212733,-3.292106157212733,2132.3457090520524,itinéraire fixe
+Travaux,12,0.4,3.692106157212733,-3.292106157212733,2112.364579703707,itinéraire fixe
+Travaux,13,0.4,3.692106157212733,-3.292106157212733,2114.057992024989,itinéraire fixe
+Heure de pointe,1,0.4666666666666667,3.692106157212733,-3.225439490546066,1783.685753794214,itinéraire fixe
+Heure de pointe,2,0.5666666666666667,3.692106157212733,-3.125439490546066,1780.99106045717,itinéraire fixe
+Sans circulation,1,0.43333333333333335,3.692106157212733,-3.2587728238794,1773.0751661451636,itinéraire fixe
+Sans circulation,2,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,3,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,4,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,5,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,6,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,7,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,8,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,9,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,10,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,11,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,12,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,13,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,14,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,15,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,16,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,17,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,18,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,19,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Circulation normale,1,0.43333333333333335,3.692106157212733,-3.2587728238794,1740.3394969593905,itinéraire fixe
+Circulation normale,2,0.45,3.692106157212733,-3.2421061572127328,1775.8545974635147,itinéraire fixe
+Circulation normale,3,0.48333333333333334,3.692106157212733,-3.2087728238793995,1767.5115717925808,itinéraire fixe
+Circulation normale,4,0.4666666666666667,3.692106157212733,-3.225439490546066,1717.49039028218,itinéraire fixe
+Circulation normale,5,0.4666666666666667,3.692106157212733,-3.225439490546066,1757.9666993184428,itinéraire fixe
+Circulation normale,6,0.45,3.692106157212733,-3.2421061572127328,1764.9225812452835,itinéraire fixe
+Circulation normale,7,0.4666666666666667,3.692106157212733,-3.225439490546066,1753.3552085138185,itinéraire fixe
+Circulation normale,8,0.45,3.692106157212733,-3.2421061572127328,1775.5167310632362,itinéraire fixe
+Circulation normale,9,0.45,3.692106157212733,-3.2421061572127328,1779.1715608276031,itinéraire fixe
+Circulation normale,10,0.48333333333333334,3.692106157212733,-3.2087728238793995,1711.7493790222948,itinéraire fixe
+Circulation normale,11,0.45,3.692106157212733,-3.2421061572127328,1717.0395054281346,itinéraire fixe
+Circulation normale,12,0.45,3.692106157212733,-3.2421061572127328,1724.6508874242813,itinéraire fixe
+Circulation normale,13,0.45,3.692106157212733,-3.2421061572127328,1775.9710184752523,itinéraire fixe
+Circulation normale,14,0.45,3.692106157212733,-3.2421061572127328,1786.615150953432,itinéraire fixe
+Circulation normale,15,0.45,3.692106157212733,-3.2421061572127328,1765.4487251516757,itinéraire fixe
+Circulation normale,16,0.4666666666666667,3.692106157212733,-3.225439490546066,1753.3812528937542,itinéraire fixe
+Circulation normale,17,0.45,3.692106157212733,-3.2421061572127328,1759.1346187120125,itinéraire fixe
+Circulation normale,18,0.45,3.692106157212733,-3.2421061572127328,1746.2995686361967,itinéraire fixe
+Circulation normale,19,0.45,3.692106157212733,-3.2421061572127328,1763.5560284960561,itinéraire fixe
+Circulation normale,20,0.4666666666666667,3.692106157212733,-3.225439490546066,1772.5027843458063,itinéraire fixe
+Circulation normale,21,0.45,3.692106157212733,-3.2421061572127328,1761.75630309458,itinéraire fixe
+Circulation normale,22,0.48333333333333334,3.692106157212733,-3.2087728238793995,1722.4569140853594,itinéraire fixe
+Circulation normale,23,0.45,3.692106157212733,-3.2421061572127328,1708.6003623497827,itinéraire fixe
+Circulation normale,24,0.5,3.692106157212733,-3.192106157212733,1751.6066398664595,itinéraire fixe
+Circulation normale,25,0.4666666666666667,3.692106157212733,-3.225439490546066,1715.0993801322577,itinéraire fixe
+Circulation normale,26,0.45,3.692106157212733,-3.2421061572127328,1750.1732003468574,itinéraire fixe
+Circulation normale,27,0.48333333333333334,3.692106157212733,-3.2087728238793995,1782.1565816275622,itinéraire fixe
+Circulation normale,28,0.45,3.692106157212733,-3.2421061572127328,1747.0562643501878,itinéraire fixe
+Circulation normale,29,0.45,3.692106157212733,-3.2421061572127328,1729.0255770913996,itinéraire fixe
+Circulation normale,30,0.4666666666666667,3.692106157212733,-3.225439490546066,1761.6272276612028,itinéraire fixe
+Circulation normale,31,0.45,3.692106157212733,-3.2421061572127328,1782.0985950820807,itinéraire fixe
+Circulation normale,32,0.45,3.692106157212733,-3.2421061572127328,1770.7435973378776,itinéraire fixe
+Circulation normale,33,0.43333333333333335,3.692106157212733,-3.2587728238794,1761.8088855664992,itinéraire fixe
+Circulation normale,34,0.4666666666666667,3.692106157212733,-3.225439490546066,1743.0412545614852,itinéraire fixe
+Circulation normale,35,0.48333333333333334,3.692106157212733,-3.2087728238793995,1756.2280183805042,itinéraire fixe
+Circulation normale,36,0.45,3.692106157212733,-3.2421061572127328,1725.5440703893316,itinéraire fixe
+Circulation normale,37,0.4666666666666667,3.692106157212733,-3.225439490546066,1711.4350957218326,itinéraire fixe
+Circulation normale,38,0.4666666666666667,3.692106157212733,-3.225439490546066,1714.5923569234787,itinéraire fixe
+Circulation normale,39,0.4666666666666667,3.692106157212733,-3.225439490546066,1740.2296766741067,itinéraire fixe
+Circulation normale,40,0.5,3.692106157212733,-3.192106157212733,1710.7386706232041,itinéraire fixe
+Circulation normale,41,0.4666666666666667,3.692106157212733,-3.225439490546066,1720.7866020801712,itinéraire fixe
+Circulation normale,42,0.4666666666666667,3.692106157212733,-3.225439490546066,1713.110949645106,itinéraire fixe
+Circulation normale,43,0.48333333333333334,3.692106157212733,-3.2087728238793995,1717.5149382143918,itinéraire fixe
+Sans circulation,1,0.26666666666666666,3.692106157212733,-3.4254394905460663,1396.010533676446,itinéraire fixe
+Sans circulation,2,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,3,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,4,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,5,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,6,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,7,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,8,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,9,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,10,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,11,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,12,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,13,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,14,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,15,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,16,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,17,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,18,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,19,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,20,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,21,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,22,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,23,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,24,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,25,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,26,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,27,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,28,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,29,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,30,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,31,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,32,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,33,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,34,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,35,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,36,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,37,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,38,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,39,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,40,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,41,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,42,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,43,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,44,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,45,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,46,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,47,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,48,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,49,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,50,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,51,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,52,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,53,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,54,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,55,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,56,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,57,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,58,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,59,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,60,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,61,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,62,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,63,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,64,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,65,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,66,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,67,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,68,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,69,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,70,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,71,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,72,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,73,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,74,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,75,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,76,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,77,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,78,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,79,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,80,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,81,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,82,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,83,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,84,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,85,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,86,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,87,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,88,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,89,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,90,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,91,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,92,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,93,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,94,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,95,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,96,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,97,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,98,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,99,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,100,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,101,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,102,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,103,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,104,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,105,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,106,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,107,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,108,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,109,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,110,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,111,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,112,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,113,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,114,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,115,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,116,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,117,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,118,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,119,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,120,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,121,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,122,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,123,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,124,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,125,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,126,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,127,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,128,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,129,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,130,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,131,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,132,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,133,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,134,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,135,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,136,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,137,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,138,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,139,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,140,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,141,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,142,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,143,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,144,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,145,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,146,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,147,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,148,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,149,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,150,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,151,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,152,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,153,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,154,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,155,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,156,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,157,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,158,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,159,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,160,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,161,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,162,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,163,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,164,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,165,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,166,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,167,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,168,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,169,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,170,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,171,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,172,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,173,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,174,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,175,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,176,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,177,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,178,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,179,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,180,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,181,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,182,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,183,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,184,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,185,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,186,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,187,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,188,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,189,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,190,0.4,3.692106157212733,-3.292106157212733,1454.1543896693963,itinéraire fixe
+Sans circulation,1,0.43333333333333335,3.692106157212733,-3.2587728238794,1773.0751661451636,itinéraire fixe
+Sans circulation,2,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,3,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,4,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,5,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,6,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,7,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,8,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,9,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,10,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,11,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,12,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,13,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,14,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,15,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,16,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,17,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,18,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,19,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,20,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,21,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,22,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,23,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,24,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,25,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,26,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,27,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,28,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,29,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,30,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,31,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,32,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,33,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,34,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,35,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,36,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,37,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,38,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,39,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,40,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,41,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,42,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,43,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,44,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,45,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,46,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,47,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,48,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,49,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,50,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,51,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,52,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,53,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,54,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,55,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,56,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,57,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,58,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,59,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,60,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,61,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,62,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,63,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,64,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,65,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,66,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,67,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,68,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,69,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,70,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,71,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,72,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,73,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,74,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,75,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,76,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,77,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,78,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,79,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,80,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,81,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,82,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,83,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,84,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,85,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,86,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,87,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,88,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,89,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,90,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,91,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,92,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,93,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,94,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,95,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Circulation normale,1,0.43333333333333335,3.692106157212733,-3.2587728238794,1740.3394969593905,itinéraire fixe
+Circulation normale,2,0.45,3.692106157212733,-3.2421061572127328,1775.8545974635147,itinéraire fixe
+Circulation normale,3,0.48333333333333334,3.692106157212733,-3.2087728238793995,1767.5115717925808,itinéraire fixe
+Circulation normale,4,0.4666666666666667,3.692106157212733,-3.225439490546066,1717.49039028218,itinéraire fixe
+Circulation normale,5,0.4666666666666667,3.692106157212733,-3.225439490546066,1757.9666993184428,itinéraire fixe
+Circulation normale,6,0.45,3.692106157212733,-3.2421061572127328,1764.9225812452835,itinéraire fixe
+Circulation normale,7,0.4666666666666667,3.692106157212733,-3.225439490546066,1753.3552085138185,itinéraire fixe
+Circulation normale,8,0.45,3.692106157212733,-3.2421061572127328,1775.5167310632362,itinéraire fixe
+Sans circulation,1,0.43333333333333335,3.692106157212733,-3.2587728238794,1773.0751661451636,itinéraire fixe
+Sans circulation,2,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,3,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,4,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,5,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,6,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,7,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,8,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,9,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,10,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,11,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,12,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,13,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,14,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,15,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,16,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,17,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,18,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,19,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,20,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,21,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,22,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,23,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,24,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,25,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,26,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,27,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,28,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,29,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,30,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,31,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,32,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,33,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,34,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,35,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,36,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,37,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,38,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,39,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,40,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,41,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,42,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,43,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,44,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,45,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,46,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,47,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Sans circulation,48,0.43333333333333335,3.692106157212733,-3.2587728238794,1766.0779017627667,itinéraire fixe
+Circulation normale,1,0.43333333333333335,3.692106157212733,-3.2587728238794,1740.3394969593905,itinéraire fixe
+Circulation normale,2,0.45,3.692106157212733,-3.2421061572127328,1775.8545974635147,itinéraire fixe
+Circulation normale,3,0.48333333333333334,3.692106157212733,-3.2087728238793995,1767.5115717925808,itinéraire fixe
+Circulation normale,4,0.4666666666666667,3.692106157212733,-3.225439490546066,1717.49039028218,itinéraire fixe
+Circulation normale,5,0.4666666666666667,3.692106157212733,-3.225439490546066,1757.9666993184428,itinéraire fixe
+Circulation normale,6,0.45,3.692106157212733,-3.2421061572127328,1764.9225812452835,itinéraire fixe
+Circulation normale,7,0.4666666666666667,3.692106157212733,-3.225439490546066,1753.3552085138185,itinéraire fixe
+Circulation normale,8,0.45,3.692106157212733,-3.2421061572127328,1775.5167310632362,itinéraire fixe
+Circulation normale,9,0.45,3.692106157212733,-3.2421061572127328,1779.1715608276031,itinéraire fixe
+Circulation normale,10,0.48333333333333334,3.692106157212733,-3.2087728238793995,1711.7493790222948,itinéraire fixe
+Circulation normale,11,0.45,3.692106157212733,-3.2421061572127328,1717.0395054281346,itinéraire fixe
+Circulation normale,12,0.45,3.692106157212733,-3.2421061572127328,1724.6508874242813,itinéraire fixe
+Circulation normale,13,0.45,3.692106157212733,-3.2421061572127328,1775.9710184752523,itinéraire fixe
+Circulation normale,14,0.45,3.692106157212733,-3.2421061572127328,1786.615150953432,itinéraire fixe
+Circulation normale,15,0.45,3.692106157212733,-3.2421061572127328,1765.4487251516757,itinéraire fixe
+Circulation normale,16,0.4666666666666667,3.692106157212733,-3.225439490546066,1753.3812528937542,itinéraire fixe
+Circulation normale,17,0.45,3.692106157212733,-3.2421061572127328,1759.1346187120125,itinéraire fixe
+Circulation normale,18,0.45,3.692106157212733,-3.2421061572127328,1746.2995686361967,itinéraire fixe
+Circulation normale,19,0.45,3.692106157212733,-3.2421061572127328,1763.5560284960561,itinéraire fixe
+Circulation normale,20,0.4666666666666667,3.692106157212733,-3.225439490546066,1772.5027843458063,itinéraire fixe
+Circulation normale,21,0.45,3.692106157212733,-3.2421061572127328,1761.75630309458,itinéraire fixe
+Circulation normale,22,0.48333333333333334,3.692106157212733,-3.2087728238793995,1722.4569140853594,itinéraire fixe
+Circulation normale,23,0.45,3.692106157212733,-3.2421061572127328,1708.6003623497827,itinéraire fixe
+Circulation normale,24,0.5,3.692106157212733,-3.192106157212733,1751.6066398664595,itinéraire fixe
+Circulation normale,25,0.4666666666666667,3.692106157212733,-3.225439490546066,1715.0993801322577,itinéraire fixe
+Circulation normale,26,0.45,3.692106157212733,-3.2421061572127328,1750.1732003468574,itinéraire fixe
+Circulation normale,27,0.48333333333333334,3.692106157212733,-3.2087728238793995,1782.1565816275622,itinéraire fixe
+Circulation normale,28,0.45,3.692106157212733,-3.2421061572127328,1747.0562643501878,itinéraire fixe
+Circulation normale,29,0.45,3.692106157212733,-3.2421061572127328,1729.0255770913996,itinéraire fixe
+Circulation normale,30,0.4666666666666667,3.692106157212733,-3.225439490546066,1761.6272276612028,itinéraire fixe
+Circulation normale,31,0.45,3.692106157212733,-3.2421061572127328,1782.0985950820807,itinéraire fixe
+Circulation normale,32,0.45,3.692106157212733,-3.2421061572127328,1770.7435973378776,itinéraire fixe
+Circulation normale,33,0.43333333333333335,3.692106157212733,-3.2587728238794,1761.8088855664992,itinéraire fixe
+Circulation normale,34,0.4666666666666667,3.692106157212733,-3.225439490546066,1743.0412545614852,itinéraire fixe
+Circulation normale,35,0.48333333333333334,3.692106157212733,-3.2087728238793995,1756.2280183805042,itinéraire fixe
+Circulation normale,36,0.45,3.692106157212733,-3.2421061572127328,1725.5440703893316,itinéraire fixe
+Circulation normale,37,0.4666666666666667,3.692106157212733,-3.225439490546066,1711.4350957218326,itinéraire fixe
+Circulation normale,38,0.4666666666666667,3.692106157212733,-3.225439490546066,1714.5923569234787,itinéraire fixe
+Circulation normale,39,0.4666666666666667,3.692106157212733,-3.225439490546066,1740.2296766741067,itinéraire fixe
+Circulation normale,40,0.5,3.692106157212733,-3.192106157212733,1710.7386706232041,itinéraire fixe
+Circulation normale,41,0.4666666666666667,3.692106157212733,-3.225439490546066,1720.7866020801712,itinéraire fixe
+Circulation normale,42,0.4666666666666667,3.692106157212733,-3.225439490546066,1713.110949645106,itinéraire fixe
+Circulation normale,43,0.48333333333333334,3.692106157212733,-3.2087728238793995,1717.5149382143918,itinéraire fixe
+Circulation normale,44,0.45,3.692106157212733,-3.2421061572127328,1774.188741753235,itinéraire fixe
+Circulation normale,45,0.45,3.692106157212733,-3.2421061572127328,1772.0545441139022,itinéraire fixe
+Circulation normale,46,0.43333333333333335,3.692106157212733,-3.2587728238794,1762.2578145523066,itinéraire fixe
+Circulation normale,47,0.45,3.692106157212733,-3.2421061572127328,1772.6804680234452,itinéraire fixe
+Circulation normale,48,0.4666666666666667,3.692106157212733,-3.225439490546066,1732.6046884348386,itinéraire fixe
+Circulation normale,49,0.45,3.692106157212733,-3.2421061572127328,1730.2724615830425,itinéraire fixe
+Circulation normale,50,0.4666666666666667,3.692106157212733,-3.225439490546066,1722.3430679608691,itinéraire fixe
+Circulation normale,51,0.45,3.692106157212733,-3.2421061572127328,1716.058803421035,itinéraire fixe
+Circulation normale,52,0.45,3.692106157212733,-3.2421061572127328,1734.2299921167312,itinéraire fixe
+Circulation normale,53,0.45,3.692106157212733,-3.2421061572127328,1736.097116565813,itinéraire fixe
+Circulation normale,54,0.4666666666666667,3.692106157212733,-3.225439490546066,1716.0553533868576,itinéraire fixe
+Circulation normale,55,0.48333333333333334,3.692106157212733,-3.2087728238793995,1783.78384822059,itinéraire fixe
+Circulation normale,56,0.4666666666666667,3.692106157212733,-3.225439490546066,1788.9908646440156,itinéraire fixe
+Circulation normale,57,0.4666666666666667,3.692106157212733,-3.225439490546066,1734.971805556128,itinéraire fixe
+Circulation normale,58,0.45,3.692106157212733,-3.2421061572127328,1732.4250770446426,itinéraire fixe
+Circulation normale,59,0.4666666666666667,3.692106157212733,-3.225439490546066,1725.419217338517,itinéraire fixe
+Circulation normale,60,0.4666666666666667,3.692106157212733,-3.225439490546066,1737.988364716516,itinéraire fixe
+Circulation normale,61,0.48333333333333334,3.692106157212733,-3.2087728238793995,1781.1041283833029,itinéraire fixe
+Circulation normale,62,0.48333333333333334,3.692106157212733,-3.2087728238793995,1708.0482689559005,itinéraire fixe
+Circulation normale,63,0.4666666666666667,3.692106157212733,-3.225439490546066,1721.1458415107693,itinéraire fixe
+Circulation normale,64,0.4666666666666667,3.692106157212733,-3.225439490546066,1733.4305310148834,itinéraire fixe
+Circulation normale,65,0.4666666666666667,3.692106157212733,-3.225439490546066,1726.3828738406291,itinéraire fixe
+Circulation normale,66,0.4666666666666667,3.692106157212733,-3.225439490546066,1737.4519705280645,itinéraire fixe
+Circulation normale,67,0.48333333333333334,3.692106157212733,-3.2087728238793995,1769.2436433933237,itinéraire fixe
+Circulation normale,68,0.4666666666666667,3.692106157212733,-3.225439490546066,1724.7101025686784,itinéraire fixe
+Circulation normale,69,0.5,3.692106157212733,-3.192106157212733,1727.1478287191171,itinéraire fixe
+Circulation normale,70,0.48333333333333334,3.692106157212733,-3.2087728238793995,1718.810049729147,itinéraire fixe
+Circulation normale,71,0.4666666666666667,3.692106157212733,-3.225439490546066,1712.7159080577276,itinéraire fixe
+Circulation normale,72,0.48333333333333334,3.692106157212733,-3.2087728238793995,1789.2170735307432,itinéraire fixe
+Circulation normale,73,0.5,3.692106157212733,-3.192106157212733,1707.1280569354858,itinéraire fixe
+Circulation normale,74,0.48333333333333334,3.692106157212733,-3.2087728238793995,1779.1022213593942,itinéraire fixe
+Circulation normale,75,0.48333333333333334,3.692106157212733,-3.2087728238793995,1775.0947168720434,itinéraire fixe
+Circulation normale,76,0.4666666666666667,3.692106157212733,-3.225439490546066,1718.8478269064526,itinéraire fixe
+Circulation normale,77,0.48333333333333334,3.692106157212733,-3.2087728238793995,1794.188296807011,itinéraire fixe
+Circulation normale,78,0.48333333333333334,3.692106157212733,-3.2087728238793995,1713.4838841096612,itinéraire fixe
+Circulation normale,79,0.4666666666666667,3.692106157212733,-3.225439490546066,1732.4825383809814,itinéraire fixe
+Circulation normale,80,0.4666666666666667,3.692106157212733,-3.225439490546066,1726.88509751142,itinéraire fixe
+Circulation normale,81,0.4666666666666667,3.692106157212733,-3.225439490546066,1741.1418036529535,itinéraire fixe
+Circulation normale,82,0.48333333333333334,3.692106157212733,-3.2087728238793995,1734.2193356224202,itinéraire fixe
+Circulation normale,83,0.4666666666666667,3.692106157212733,-3.225439490546066,1762.2944024548779,itinéraire fixe
+Circulation normale,84,0.4666666666666667,3.692106157212733,-3.225439490546066,1730.7160385420934,itinéraire fixe
+Circulation normale,85,0.4666666666666667,3.692106157212733,-3.225439490546066,1722.5043572604,itinéraire fixe
+Circulation normale,86,0.5,3.692106157212733,-3.192106157212733,1752.3381957727038,itinéraire fixe
+Circulation normale,87,0.4666666666666667,3.692106157212733,-3.225439490546066,1724.5612190879147,itinéraire fixe
+Circulation normale,88,0.4666666666666667,3.692106157212733,-3.225439490546066,1740.8447011418143,itinéraire fixe
+Circulation normale,89,0.48333333333333334,3.692106157212733,-3.2087728238793995,1751.9993860722761,itinéraire fixe
+Circulation normale,90,0.48333333333333334,3.692106157212733,-3.2087728238793995,1707.096793183625,itinéraire fixe
+Circulation normale,91,0.4666666666666667,3.692106157212733,-3.225439490546066,1769.2191502069977,itinéraire fixe
+Circulation normale,92,0.4666666666666667,3.692106157212733,-3.225439490546066,1732.5574689958778,itinéraire fixe
+Circulation normale,93,0.4666666666666667,3.692106157212733,-3.225439490546066,1727.1057667964503,itinéraire fixe
+Circulation normale,94,0.4666666666666667,3.692106157212733,-3.225439490546066,1722.056574772982,itinéraire fixe
+Circulation normale,95,0.45,3.692106157212733,-3.2421061572127328,1794.8705521794386,itinéraire fixe
+Circulation normale,96,0.48333333333333334,3.692106157212733,-3.2087728238793995,1779.8900160766204,itinéraire fixe
+Circulation normale,97,0.45,3.692106157212733,-3.2421061572127328,1728.0999238670988,itinéraire fixe
+Circulation normale,98,0.4666666666666667,3.692106157212733,-3.225439490546066,1712.9721020321763,itinéraire fixe
+Circulation normale,99,0.48333333333333334,3.692106157212733,-3.2087728238793995,1706.0134854340024,itinéraire fixe
+Circulation normale,100,0.48333333333333334,3.692106157212733,-3.2087728238793995,1776.2750330399076,itinéraire fixe
+Circulation normale,101,0.45,3.692106157212733,-3.2421061572127328,1737.8829639817052,itinéraire fixe
+Circulation normale,102,0.45,3.692106157212733,-3.2421061572127328,1722.6371633888446,itinéraire fixe
+Circulation normale,103,0.4666666666666667,3.692106157212733,-3.225439490546066,1713.3007674873136,itinéraire fixe
+Circulation normale,104,0.45,3.692106157212733,-3.2421061572127328,1730.8018548193513,itinéraire fixe
+Circulation normale,105,0.4666666666666667,3.692106157212733,-3.225439490546066,1715.4562186740534,itinéraire fixe
+Circulation normale,106,0.45,3.692106157212733,-3.2421061572127328,1741.5602752188647,itinéraire fixe
+Circulation normale,107,0.5,3.692106157212733,-3.192106157212733,1764.1346504881762,itinéraire fixe
+Circulation normale,108,0.45,3.692106157212733,-3.2421061572127328,1772.4563245812785,itinéraire fixe
+Circulation normale,109,0.43333333333333335,3.692106157212733,-3.2587728238794,1765.4041023310008,itinéraire fixe
+Circulation normale,110,0.4666666666666667,3.692106157212733,-3.225439490546066,1739.2514826823551,itinéraire fixe
+Circulation normale,111,0.45,3.692106157212733,-3.2421061572127328,1738.4326234008213,itinéraire fixe
+Circulation normale,112,0.4666666666666667,3.692106157212733,-3.225439490546066,1716.2697473990042,itinéraire fixe
+Circulation normale,113,0.45,3.692106157212733,-3.2421061572127328,1744.9530264328998,itinéraire fixe
+Circulation normale,114,0.5,3.692106157212733,-3.192106157212733,1760.1367073759438,itinéraire fixe
+Circulation normale,115,0.4666666666666667,3.692106157212733,-3.225439490546066,1736.7882627752974,itinéraire fixe
+Circulation normale,116,0.5,3.692106157212733,-3.192106157212733,1770.954524462452,itinéraire fixe
+Circulation normale,117,0.48333333333333334,3.692106157212733,-3.2087728238793995,1772.4381593141552,itinéraire fixe
+Circulation normale,118,0.5,3.692106157212733,-3.192106157212733,1777.2386953905545,itinéraire fixe
+Circulation normale,119,0.5,3.692106157212733,-3.192106157212733,1725.1935297399527,itinéraire fixe
+Circulation normale,120,0.48333333333333334,3.692106157212733,-3.2087728238793995,1706.9221811169036,itinéraire fixe
+Circulation normale,121,0.48333333333333334,3.692106157212733,-3.2087728238793995,1714.2843809890335,itinéraire fixe
+Circulation normale,122,0.48333333333333334,3.692106157212733,-3.2087728238793995,1714.6715695687851,itinéraire fixe
+Circulation normale,123,0.48333333333333334,3.692106157212733,-3.2087728238793995,1770.2032442124653,itinéraire fixe
+Circulation normale,124,0.48333333333333334,3.692106157212733,-3.2087728238793995,1781.719829735448,itinéraire fixe
+Circulation normale,125,0.48333333333333334,3.692106157212733,-3.2087728238793995,1788.26491013689,itinéraire fixe
+Circulation normale,126,0.48333333333333334,3.692106157212733,-3.2087728238793995,1770.8263085552378,itinéraire fixe
+Circulation normale,127,0.4666666666666667,3.692106157212733,-3.225439490546066,1773.120782734092,itinéraire fixe
+Circulation normale,128,0.4666666666666667,3.692106157212733,-3.225439490546066,1701.6202686266192,itinéraire fixe
+Circulation normale,129,0.5,3.692106157212733,-3.192106157212733,1711.0655914828162,itinéraire fixe
+Circulation normale,130,0.48333333333333334,3.692106157212733,-3.2087728238793995,1773.0992866701663,itinéraire fixe
+Circulation normale,131,0.4666666666666667,3.692106157212733,-3.225439490546066,1725.3876799711843,itinéraire fixe
+Circulation normale,132,0.4666666666666667,3.692106157212733,-3.225439490546066,1768.2033032892518,itinéraire fixe
+Circulation normale,133,0.48333333333333334,3.692106157212733,-3.2087728238793995,1717.3224821324188,itinéraire fixe
+Circulation normale,134,0.4666666666666667,3.692106157212733,-3.225439490546066,1723.9273038473252,itinéraire fixe
+Circulation normale,135,0.5166666666666667,3.692106157212733,-3.1754394905460663,1760.9475387327054,itinéraire fixe
+Circulation normale,136,0.48333333333333334,3.692106157212733,-3.2087728238793995,1779.4129449538548,itinéraire fixe
+Circulation normale,137,0.4666666666666667,3.692106157212733,-3.225439490546066,1727.0811082714386,itinéraire fixe
+Circulation normale,138,0.48333333333333334,3.692106157212733,-3.2087728238793995,1716.7759039355312,itinéraire fixe
+Circulation normale,139,0.4666666666666667,3.692106157212733,-3.225439490546066,1723.0082861167243,itinéraire fixe
+Circulation normale,140,0.48333333333333334,3.692106157212733,-3.2087728238793995,1766.6852255812184,itinéraire fixe
+Circulation normale,141,0.48333333333333334,3.692106157212733,-3.2087728238793995,1763.065538016551,itinéraire fixe
+Circulation normale,142,0.4666666666666667,3.692106157212733,-3.225439490546066,1729.4214435643476,itinéraire fixe
+Circulation normale,143,0.4666666666666667,3.692106157212733,-3.225439490546066,1724.6403108137854,itinéraire fixe
+Circulation normale,144,0.48333333333333334,3.692106157212733,-3.2087728238793995,1704.2956688073818,itinéraire fixe
+Circulation normale,145,0.4666666666666667,3.692106157212733,-3.225439490546066,1722.851514574253,itinéraire fixe
+Circulation normale,146,0.4666666666666667,3.692106157212733,-3.225439490546066,1725.5520153003392,itinéraire fixe
+Circulation normale,147,0.48333333333333334,3.692106157212733,-3.2087728238793995,1714.6760330138445,itinéraire fixe
+Circulation normale,148,0.48333333333333334,3.692106157212733,-3.2087728238793995,1707.8782292889696,itinéraire fixe
+Circulation normale,149,0.48333333333333334,3.692106157212733,-3.2087728238793995,1707.9019345301638,itinéraire fixe
+Circulation normale,150,0.4666666666666667,3.692106157212733,-3.225439490546066,1719.165057303274,itinéraire fixe
+Circulation normale,151,0.48333333333333334,3.692106157212733,-3.2087728238793995,1709.7261953381467,itinéraire fixe
+Heure de pointe,1,0.4666666666666667,3.692106157212733,-3.225439490546066,1783.685753794214,itinéraire fixe
+Travaux,1,0.36666666666666664,3.692106157212733,-3.3254394905460662,2123.913639189424,itinéraire fixe
+Travaux,2,0.4,3.692106157212733,-3.292106157212733,2111.9219243285656,itinéraire fixe
+Travaux,3,0.4,3.692106157212733,-3.292106157212733,2112.23177646129,itinéraire fixe
+Travaux,4,0.38333333333333336,3.692106157212733,-3.3087728238793996,2133.104724836564,itinéraire fixe
+Travaux,5,0.4,3.692106157212733,-3.292106157212733,2112.538539814536,itinéraire fixe
+Travaux,6,0.4,3.692106157212733,-3.292106157212733,2112.4363948646264,itinéraire fixe
+Travaux,7,0.4,3.692106157212733,-3.292106157212733,2112.5034801002435,itinéraire fixe
+Travaux,8,0.4,3.692106157212733,-3.292106157212733,2112.436377639776,itinéraire fixe
+Travaux,9,0.4,3.692106157212733,-3.292106157212733,2112.118054828069,itinéraire fixe
+Travaux,10,0.4,3.692106157212733,-3.292106157212733,2112.389477694587,itinéraire fixe
+Travaux,11,0.4,3.692106157212733,-3.292106157212733,2132.3457090520524,itinéraire fixe
+Travaux,12,0.4,3.692106157212733,-3.292106157212733,2112.364579703707,itinéraire fixe

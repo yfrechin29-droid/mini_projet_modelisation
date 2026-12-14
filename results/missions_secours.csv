@@ -1,0 +1,67 @@
+scenario,nb_patients_hopital,s,hop,arrivee,total,string(current_date)
+Circulation normale,1,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.2666666666666666,6.216666666666667,2025-03-10 08:11:21
+Circulation normale,1,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.2666666666666666,6.216666666666667,2025-03-10 08:11:21
+Circulation normale,2,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,3.066666666666667,6.35,2025-03-10 08:16:20
+Circulation normale,3,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.5833333333333335,5.233333333333333,2025-03-10 08:18:55
+Circulation normale,4,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,3.1666666666666665,7.633333333333334,2025-03-10 08:19:11
+Circulation normale,5,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.1166666666666667,4.016666666666667,2025-03-10 08:21:03
+Circulation normale,6,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.2333333333333334,4.566666666666666,2025-03-10 08:26:34
+Circulation normale,7,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.55,4.633333333333334,2025-03-10 08:31:26
+Circulation normale,8,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.9166666666666667,5.633333333333334,2025-03-10 08:35:09
+Circulation normale,9,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4166666666666667,2.85,2025-03-10 08:35:16
+Circulation normale,10,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.7833333333333333,5.95,2025-03-10 08:37:23
+Circulation normale,11,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.816666666666667,6.15,2025-03-10 08:41:13
+Circulation normale,12,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.2166666666666666,4.466666666666667,2025-03-10 08:41:56
+Circulation normale,13,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.0,6.5,2025-03-10 08:47:18
+Circulation normale,14,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.9166666666666665,6.8,2025-03-10 08:49:39
+Circulation normale,15,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.0,3.75,2025-03-10 08:51:06
+Circulation normale,16,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.6166666666666667,4.9,2025-03-10 08:55:31
+Embouteillage,1,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.216666666666667,6.933333333333334,2025-03-10 08:12:04
+Embouteillage,2,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,3.816666666666667,7.1,2025-03-10 08:17:05
+Embouteillage,3,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.933333333333333,5.6,2025-03-10 08:19:17
+Embouteillage,4,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,3.283333333333333,8.8,2025-03-10 08:20:21
+Travaux,1,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.45,6.566666666666666,2025-03-10 08:11:42
+Travaux,2,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,3.066666666666667,6.283333333333333,2025-03-10 08:16:16
+Travaux,3,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.2666666666666666,4.916666666666667,2025-03-10 08:18:36
+Travaux,4,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,3.3,8.0,2025-03-10 08:19:33
+Travaux,5,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.8333333333333334,3.75,2025-03-10 08:20:47
+Travaux,6,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.5166666666666666,4.966666666666667,2025-03-10 08:26:58
+Travaux,7,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.75,4.833333333333333,2025-03-10 08:31:38
+Travaux,8,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4166666666666667,2.85,2025-03-10 08:35:16
+Travaux,9,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.3333333333333335,6.283333333333333,2025-03-10 08:35:48
+Travaux,10,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.85,5.766666666666667,2025-03-10 08:37:12
+Circulation normale,1,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4166666666666667,3.066666666666667,2025-03-10 08:05:13
+Circulation normale,2,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.6833333333333333,3.3,2025-03-10 08:10:44
+Circulation normale,3,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,3.25,6.266666666666667,2025-03-10 08:16:50
+Circulation normale,4,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.2333333333333334,4.416666666666667,2025-03-10 08:18:16
+Circulation normale,5,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.6166666666666667,4.9,2025-03-10 08:22:12
+Circulation normale,6,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.9833333333333334,5.333333333333333,2025-03-10 08:27:32
+Circulation normale,7,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.55,4.35,2025-03-10 08:27:43
+Circulation normale,8,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.9166666666666665,7.3,2025-03-10 08:34:51
+Circulation normale,9,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.3166666666666667,4.55,2025-03-10 08:36:14
+Circulation normale,10,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.6666666666666667,5.566666666666666,2025-03-10 08:43:04
+Circulation normale,11,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.2,4.216666666666667,2025-03-10 08:46:19
+Circulation normale,12,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.8333333333333335,5.633333333333334,2025-03-10 08:49:53
+Circulation normale,1,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4166666666666667,3.066666666666667,2025-03-10 08:05:13
+Circulation normale,1,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4166666666666667,3.066666666666667,2025-03-10 08:05:13
+Circulation normale,2,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.6833333333333333,3.3,2025-03-10 08:10:44
+Circulation normale,1,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4166666666666667,3.066666666666667,2025-03-10 08:05:13
+Circulation normale,2,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.6833333333333333,3.3,2025-03-10 08:10:44
+Circulation normale,3,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,3.25,6.266666666666667,2025-03-10 08:16:50
+Circulation normale,4,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.2333333333333334,4.416666666666667,2025-03-10 08:18:16
+Circulation normale,5,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.6166666666666667,4.9,2025-03-10 08:22:12
+Circulation normale,6,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.9833333333333334,5.333333333333333,2025-03-10 08:27:32
+Circulation normale,7,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.55,4.35,2025-03-10 08:27:43
+Circulation normale,1,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4166666666666667,3.066666666666667,2025-03-10 08:05:13
+Circulation normale,2,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.6833333333333333,3.3,2025-03-10 08:10:44
+Circulation normale,3,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,3.25,6.266666666666667,2025-03-10 08:16:50
+Circulation normale,4,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.2333333333333334,4.416666666666667,2025-03-10 08:18:16
+Circulation normale,5,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.6166666666666667,4.9,2025-03-10 08:22:12
+Circulation normale,6,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.9833333333333334,5.333333333333333,2025-03-10 08:27:32
+Circulation normale,7,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.55,4.35,2025-03-10 08:27:43
+Circulation normale,8,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.9166666666666665,7.3,2025-03-10 08:34:51
+Circulation normale,1,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.4166666666666667,3.066666666666667,2025-03-10 08:05:13
+Circulation normale,2,SAMU,Hôpital d'Instruction des Armées Clermont-Tonnerre,0.6833333333333333,3.3,2025-03-10 08:10:44
+Circulation normale,3,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,3.25,6.266666666666667,2025-03-10 08:16:50
+Circulation normale,4,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,2.2333333333333334,4.416666666666667,2025-03-10 08:18:16
+Circulation normale,5,pompiers,Hôpital d'Instruction des Armées Clermont-Tonnerre,1.6166666666666667,4.9,2025-03-10 08:22:12
